@@ -8,7 +8,7 @@
     if (!next) { form = null; expanded = false; return; }
     if (next !== form) { form = next; expanded = false; }
     content.querySelectorAll('details').forEach(detail => {
-      if (!seen.has(detail)) { seen.add(detail); detail.open = expanded; }
+      if (!seen.has(detail)) { seen.add(detail); if (detail.id !== 'registrationDetails' || expanded) detail.open = expanded; }
     });
     let button = content.querySelector('#toggleAllFormDetails');
     if (!button) {

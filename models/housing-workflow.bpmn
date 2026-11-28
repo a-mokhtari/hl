@@ -256,49 +256,8 @@
 					<vp:Caption Height="100" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="190" X="20" Y="0"/>
 					<vp:FillColor Color1="-16760768" Style="1" Transparency="0" Type="1"/>
 				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_eligible">
-					<vp:VpId Value="gpC0m4WAUOAINgZc"/>
-					<vp:ShapeType Value="BPGateway"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="8"/>
-						<vp:ColorProperty Name="background" Value="-8728587"/>
-						<vp:ColorProperty Name="foreground" Value="-16777216"/>
-						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="0"/>
-						<vp:IntegerProperty Name="parentConnectorLineLength" Value="0"/>
-						<vp:BooleanProperty Name="connectToPoint" Value="false"/>
-						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
-						<vp:BooleanProperty Name="coverConnector" Value="false"/>
-						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
-						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-12566464" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="0.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="20" InternalHeight="20" InternalWidth="176" Side="1" Visible="true" Width="177" X="1529" Y="200"/>
-					<vp:FillColor Color1="-32768" Style="1" Transparency="0" Type="1"/>
-				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_exception">
-					<vp:VpId Value="wpC0m4WAUOAINgZe"/>
-					<vp:ShapeType Value="BPTask"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="12"/>
-						<vp:ColorProperty Name="background" Value="-8728587"/>
-						<vp:ColorProperty Name="foreground" Value="-1"/>
-						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="0"/>
-						<vp:IntegerProperty Name="parentConnectorLineLength" Value="0"/>
-						<vp:BooleanProperty Name="connectToPoint" Value="false"/>
-						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
-						<vp:BooleanProperty Name="coverConnector" Value="false"/>
-						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-1" Name="Tahoma" Size="14" Style="0"/>
-					<vp:Line Cap="0" Color="-1" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="100" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="190" X="20" Y="0"/>
-					<vp:FillColor Color1="-16760768" Style="1" Transparency="0" Type="1"/>
-				</vp:DiagramElementExtension>
+				
+				
 				<vp:DiagramElementExtension Idref="DI_docs">
 					<vp:VpId Value="opC0m4WAUOAINgZg"/>
 					<vp:ShapeType Value="BPTask"/>
@@ -664,114 +623,11 @@
 					<vp:Caption Height="100" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="190" X="20" Y="0"/>
 					<vp:FillColor Color1="-16760768" Style="1" Transparency="0" Type="1"/>
 				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_exceptionExecutive">
-					<vp:VpId Value="BpC0m4WAUOAINgaE"/>
-					<vp:ShapeType Value="BPTask"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="44"/>
-						<vp:ColorProperty Name="background" Value="-8728587"/>
-						<vp:ColorProperty Name="foreground" Value="-1"/>
-						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="0"/>
-						<vp:IntegerProperty Name="parentConnectorLineLength" Value="0"/>
-						<vp:BooleanProperty Name="connectToPoint" Value="false"/>
-						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
-						<vp:BooleanProperty Name="coverConnector" Value="false"/>
-						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-1" Name="Tahoma" Size="14" Style="0"/>
-					<vp:Line Cap="0" Color="-1" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="100" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="190" X="20" Y="0"/>
-					<vp:FillColor Color1="-16760768" Style="1" Transparency="0" Type="1"/>
-				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_exceptionHR">
-					<vp:VpId Value="hpC0m4WAUOAINgaG"/>
-					<vp:ShapeType Value="BPTask"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="48"/>
-						<vp:ColorProperty Name="background" Value="-8728587"/>
-						<vp:ColorProperty Name="foreground" Value="-1"/>
-						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="0"/>
-						<vp:IntegerProperty Name="parentConnectorLineLength" Value="0"/>
-						<vp:BooleanProperty Name="connectToPoint" Value="false"/>
-						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
-						<vp:BooleanProperty Name="coverConnector" Value="false"/>
-						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-1" Name="Tahoma" Size="14" Style="0"/>
-					<vp:Line Cap="0" Color="-1" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="100" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="12" Visible="true" Width="190" X="20" Y="0"/>
-					<vp:FillColor Color1="-16760768" Style="1" Transparency="0" Type="1"/>
-				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_exceptionDecision">
-					<vp:VpId Value="RpC0m4WAUOAINgaI"/>
-					<vp:ShapeType Value="BPGateway"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="50"/>
-						<vp:ColorProperty Name="background" Value="-8728587"/>
-						<vp:ColorProperty Name="foreground" Value="-16777216"/>
-						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="0"/>
-						<vp:IntegerProperty Name="parentConnectorLineLength" Value="0"/>
-						<vp:BooleanProperty Name="connectToPoint" Value="false"/>
-						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
-						<vp:BooleanProperty Name="coverConnector" Value="false"/>
-						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
-						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-12566464" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="0.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="15" InternalHeight="15" InternalWidth="160" Side="1" Visible="true" Width="156" X="2061" Y="1916"/>
-					<vp:FillColor Color1="-32768" Style="1" Transparency="0" Type="1"/>
-				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_exceptionClosed">
-					<vp:VpId Value="ZpC0m4WAUOAINgaK"/>
-					<vp:ShapeType Value="BPEndEvent"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="52"/>
-						<vp:ColorProperty Name="background" Value="-8728587"/>
-						<vp:ColorProperty Name="foreground" Value="-16777216"/>
-						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="0"/>
-						<vp:IntegerProperty Name="parentConnectorLineLength" Value="0"/>
-						<vp:BooleanProperty Name="connectToPoint" Value="false"/>
-						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
-						<vp:BooleanProperty Name="coverConnector" Value="false"/>
-						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
-						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-12566464" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="0.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="15" InternalHeight="15" InternalWidth="260" Side="1" Visible="true" Width="151" X="2507" Y="1918"/>
-					<vp:FillColor Color1="-4194304" Style="1" Transparency="0" Type="1"/>
-				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_Merge_docs">
-					<vp:VpId Value="5pC0m4WAUOAINgaM"/>
-					<vp:ShapeType Value="BPGateway"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="56"/>
-						<vp:ColorProperty Name="background" Value="-8728587"/>
-						<vp:ColorProperty Name="foreground" Value="-16777216"/>
-						<vp:IntegerProperty Name="parentConnectorHeaderLength" Value="0"/>
-						<vp:IntegerProperty Name="parentConnectorLineLength" Value="0"/>
-						<vp:BooleanProperty Name="connectToPoint" Value="false"/>
-						<vp:DoubleProperty Name="parentConnectorDTheta" Value="0.0"/>
-						<vp:BooleanProperty Name="coverConnector" Value="false"/>
-						<vp:BooleanProperty Name="requestDefaultSize" Value="false"/>
-						<vp:IntegerProperty Name="0cpPlct" Value="10"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-12566464" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16777216" Transparency="0" Weight="0.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="2136" Y="260"/>
-					<vp:FillColor Color1="-32768" Style="1" Transparency="0" Type="1"/>
-				</vp:DiagramElementExtension>
+				
+				
+				
+				
+				
 				<vp:DiagramElementExtension Idref="DI_Merge_executive">
 					<vp:VpId Value="lpC0m4WAUOAINgaO"/>
 					<vp:ShapeType Value="BPGateway"/>
@@ -816,35 +672,7 @@
 					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="4396" Y="410"/>
 					<vp:FillColor Color1="-32768" Style="1" Transparency="0" Type="1"/>
 				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_Flow_4">
-					<vp:VpId Value="DpC0m4WAUOAINgaU"/>
-					<vp:ShapeType Value="BPSequenceFlow"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="74"/>
-						<vp:IntegerProperty Name="x" Value="1578"/>
-						<vp:IntegerProperty Name="y" Value="221"/>
-						<vp:IntegerProperty Name="width" Value="76"/>
-						<vp:IntegerProperty Name="height" Value="166"/>
-						<vp:ColorProperty Name="background" Value="-16777216"/>
-						<vp:ColorProperty Name="foreground" Value="-16760768"/>
-						<vp:BooleanProperty Name="requestResetCaptionSize" Value="true"/>
-						<vp:IntegerProperty Name="connectorStyle" Value="4"/>
-						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
-						<vp:IntegerProperty Name="toConnectType" Value="0"/>
-						<vp:BooleanProperty Name="useFromShapeCenter" Value="false"/>
-						<vp:BooleanProperty Name="useToShapeCenter" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-16760768" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16760768" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="16" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="38" X="1599" Y="289"/>
-					<vp:ConnectorStyle Value="4"/>
-				</vp:DiagramElementExtension>
+				
 				<vp:DiagramElementExtension Idref="DI_Flow_23">
 					<vp:VpId Value="zpC0m4WAUOAINgaW"/>
 					<vp:ShapeType Value="BPSequenceFlow"/>
@@ -873,34 +701,7 @@
 					<vp:Caption Height="22" InternalHeight="20" InternalWidth="133" Side="1" Visible="true" Width="134" X="7408" Y="1826"/>
 					<vp:ConnectorStyle Value="4"/>
 				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_Ex5">
-					<vp:VpId Value="LpC0m4WAUOAINgac"/>
-					<vp:ShapeType Value="BPSequenceFlow"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="78"/>
-						<vp:IntegerProperty Name="x" Value="2115"/>
-						<vp:IntegerProperty Name="y" Value="1840"/>
-						<vp:IntegerProperty Name="width" Value="505"/>
-						<vp:IntegerProperty Name="height" Value="100"/>
-						<vp:ColorProperty Name="background" Value="-16777216"/>
-						<vp:ColorProperty Name="foreground" Value="-16760768"/>
-						<vp:IntegerProperty Name="connectorStyle" Value="4"/>
-						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
-						<vp:IntegerProperty Name="toConnectType" Value="0"/>
-						<vp:BooleanProperty Name="useFromShapeCenter" Value="false"/>
-						<vp:BooleanProperty Name="useToShapeCenter" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-16760768" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16760768" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="15" InternalHeight="15" InternalWidth="108" Side="1" Visible="true" Width="76" X="2337" Y="1867"/>
-					<vp:ConnectorStyle Value="4"/>
-				</vp:DiagramElementExtension>
+				
 				<vp:DiagramElementExtension Idref="DI_Flow_7">
 					<vp:VpId Value="rpC0m4WAUOAINgae"/>
 					<vp:ShapeType Value="BPSequenceFlow"/>
@@ -1013,63 +814,8 @@
 					<vp:Caption Height="15" InternalHeight="15" InternalWidth="87" Side="1" Visible="true" Width="85" X="4727" Y="1850"/>
 					<vp:ConnectorStyle Value="4"/>
 				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_Flow_5">
-					<vp:VpId Value="HpC0m4WAUOAINgaq"/>
-					<vp:ShapeType Value="BPSequenceFlow"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="88"/>
-						<vp:IntegerProperty Name="x" Value="1573"/>
-						<vp:IntegerProperty Name="y" Value="176"/>
-						<vp:IntegerProperty Name="width" Value="616"/>
-						<vp:IntegerProperty Name="height" Value="125"/>
-						<vp:ColorProperty Name="background" Value="-16777216"/>
-						<vp:ColorProperty Name="foreground" Value="-16760768"/>
-						<vp:BooleanProperty Name="requestResetCaptionSize" Value="true"/>
-						<vp:IntegerProperty Name="connectorStyle" Value="4"/>
-						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
-						<vp:IntegerProperty Name="toConnectType" Value="0"/>
-						<vp:BooleanProperty Name="useFromShapeCenter" Value="false"/>
-						<vp:BooleanProperty Name="useToShapeCenter" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-16760768" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16760768" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="17" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="35" X="1862" Y="227"/>
-					<vp:ConnectorStyle Value="4"/>
-				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_Ex3">
-					<vp:VpId Value="HpC0m4WAUOAINgas"/>
-					<vp:ShapeType Value="BPSequenceFlow"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="90"/>
-						<vp:IntegerProperty Name="x" Value="1672"/>
-						<vp:IntegerProperty Name="y" Value="1840"/>
-						<vp:IntegerProperty Name="width" Value="503"/>
-						<vp:IntegerProperty Name="height" Value="100"/>
-						<vp:ColorProperty Name="background" Value="-16777216"/>
-						<vp:ColorProperty Name="foreground" Value="-16760768"/>
-						<vp:IntegerProperty Name="connectorStyle" Value="4"/>
-						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
-						<vp:IntegerProperty Name="toConnectType" Value="0"/>
-						<vp:BooleanProperty Name="useFromShapeCenter" Value="false"/>
-						<vp:BooleanProperty Name="useToShapeCenter" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-16760768" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16760768" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="15" InternalHeight="15" InternalWidth="87" Side="1" Visible="true" Width="65" X="1877" Y="1865"/>
-					<vp:ConnectorStyle Value="4"/>
-				</vp:DiagramElementExtension>
+				
+				
 				<vp:DiagramElementExtension Idref="DI_Flow_8">
 					<vp:VpId Value="npC0m4WAUOAINgau"/>
 					<vp:ShapeType Value="BPSequenceFlow"/>
@@ -1155,34 +901,7 @@
 					<vp:Caption Height="15" InternalHeight="15" InternalWidth="171" Side="1" Visible="true" Width="170" X="5161" Y="1832"/>
 					<vp:ConnectorStyle Value="4"/>
 				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_Ex2">
-					<vp:VpId Value="XpC0m4WAUOAINga0"/>
-					<vp:ShapeType Value="BPSequenceFlow"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="98"/>
-						<vp:IntegerProperty Name="x" Value="1567"/>
-						<vp:IntegerProperty Name="y" Value="1390"/>
-						<vp:IntegerProperty Name="width" Value="100"/>
-						<vp:IntegerProperty Name="height" Value="500"/>
-						<vp:ColorProperty Name="background" Value="-16777216"/>
-						<vp:ColorProperty Name="foreground" Value="-16760768"/>
-						<vp:IntegerProperty Name="connectorStyle" Value="4"/>
-						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
-						<vp:IntegerProperty Name="toConnectType" Value="0"/>
-						<vp:BooleanProperty Name="useFromShapeCenter" Value="false"/>
-						<vp:BooleanProperty Name="useToShapeCenter" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-16760768" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16760768" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="15" InternalHeight="15" InternalWidth="115" Side="1" Visible="true" Width="72" X="1581" Y="1642"/>
-					<vp:ConnectorStyle Value="4"/>
-				</vp:DiagramElementExtension>
+				
 				<vp:DiagramElementExtension Idref="DI_Flow_9">
 					<vp:VpId Value="3pC0m4WAUOAINga4"/>
 					<vp:ShapeType Value="BPSequenceFlow"/>
@@ -1324,34 +1043,7 @@
 					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="5800" Y="2240"/>
 					<vp:ConnectorStyle Value="4"/>
 				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_Ex1">
-					<vp:VpId Value="vpC0m4WAUOAINgbE"/>
-					<vp:ShapeType Value="BPSequenceFlow"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="110"/>
-						<vp:IntegerProperty Name="x" Value="1567"/>
-						<vp:IntegerProperty Name="y" Value="400"/>
-						<vp:IntegerProperty Name="width" Value="100"/>
-						<vp:IntegerProperty Name="height" Value="990"/>
-						<vp:ColorProperty Name="background" Value="-16777216"/>
-						<vp:ColorProperty Name="foreground" Value="-16760768"/>
-						<vp:IntegerProperty Name="connectorStyle" Value="4"/>
-						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
-						<vp:IntegerProperty Name="toConnectType" Value="0"/>
-						<vp:BooleanProperty Name="useFromShapeCenter" Value="false"/>
-						<vp:BooleanProperty Name="useToShapeCenter" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-16760768" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16760768" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="15" InternalHeight="15" InternalWidth="115" Side="1" Visible="true" Width="72" X="1579" Y="841"/>
-					<vp:ConnectorStyle Value="4"/>
-				</vp:DiagramElementExtension>
+				
 				<vp:DiagramElementExtension Idref="DI_ExecutiveReturnForCorrection">
 					<vp:VpId Value="fpC0m4WAUOAINgbG"/>
 					<vp:ShapeType Value="BPSequenceFlow"/>
@@ -1436,62 +1128,8 @@
 					<vp:Caption Height="15" InternalHeight="15" InternalWidth="240" Side="1" Visible="true" Width="240" X="5022" Y="1058"/>
 					<vp:ConnectorStyle Value="4"/>
 				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_Ex4">
-					<vp:VpId Value="AZC0m4WAUOAINgbO"/>
-					<vp:ShapeType Value="BPSequenceFlow"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="118"/>
-						<vp:IntegerProperty Name="x" Value="2095"/>
-						<vp:IntegerProperty Name="y" Value="209"/>
-						<vp:IntegerProperty Name="width" Value="100"/>
-						<vp:IntegerProperty Name="height" Value="1711"/>
-						<vp:ColorProperty Name="background" Value="-16777216"/>
-						<vp:ColorProperty Name="foreground" Value="-16760768"/>
-						<vp:IntegerProperty Name="connectorStyle" Value="4"/>
-						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
-						<vp:IntegerProperty Name="toConnectType" Value="0"/>
-						<vp:BooleanProperty Name="useFromShapeCenter" Value="false"/>
-						<vp:BooleanProperty Name="useToShapeCenter" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-16760768" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16760768" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="15" InternalHeight="15" InternalWidth="240" Side="1" Visible="true" Width="178" X="2052" Y="1640"/>
-					<vp:ConnectorStyle Value="4"/>
-				</vp:DiagramElementExtension>
-				<vp:DiagramElementExtension Idref="DI_Flow_Merge_docs">
-					<vp:VpId Value="AZC0m4WAUOAINgbQ"/>
-					<vp:ShapeType Value="BPSequenceFlow"/>
-					<vp:DiagramElementProperties>
-						<vp:IntegerProperty Name="zOrder" Value="120"/>
-						<vp:IntegerProperty Name="x" Value="2103"/>
-						<vp:IntegerProperty Name="y" Value="177"/>
-						<vp:IntegerProperty Name="width" Value="443"/>
-						<vp:IntegerProperty Name="height" Value="125"/>
-						<vp:ColorProperty Name="background" Value="-16777216"/>
-						<vp:ColorProperty Name="foreground" Value="-16760768"/>
-						<vp:IntegerProperty Name="connectorStyle" Value="4"/>
-						<vp:IntegerProperty Name="fromShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeXDiff" Value="0"/>
-						<vp:IntegerProperty Name="toShapeYDiff" Value="0"/>
-						<vp:IntegerProperty Name="fromConnectType" Value="0"/>
-						<vp:IntegerProperty Name="toConnectType" Value="0"/>
-						<vp:BooleanProperty Name="useFromShapeCenter" Value="false"/>
-						<vp:BooleanProperty Name="useToShapeCenter" Value="false"/>
-					</vp:DiagramElementProperties>
-					<vp:ElementFont Color="-16760768" Name="Tahoma" Size="12" Style="0"/>
-					<vp:Line Cap="0" Color="-16760768" Transparency="0" Weight="1.0">
-						<vp:Stroke/>
-					</vp:Line>
-					<vp:Caption Height="0" InternalHeight="-2147483648" InternalWidth="-2147483648" Side="1" Visible="true" Width="20" X="2327" Y="260"/>
-					<vp:ConnectorStyle Value="4"/>
-				</vp:DiagramElementExtension>
+				
+				
 				<vp:DiagramElementExtension Idref="DI_Flow_Merge_executive">
 					<vp:VpId Value="AZC0m4WAUOAINgbS"/>
 					<vp:ShapeType Value="BPSequenceFlow"/>
@@ -1805,13 +1443,13 @@
 				</extensionElements>
 				<flowNodeRef>Lane_Admin_start</flowNodeRef>
 				<flowNodeRef>register</flowNodeRef>
-				<flowNodeRef>eligible</flowNodeRef>
-				<flowNodeRef>exception</flowNodeRef>
+				
+				
 				<flowNodeRef>docs</flowNodeRef>
 				<flowNodeRef>correctRequest</flowNodeRef>
-				<flowNodeRef>Merge_docs</flowNodeRef>
+				
 				<flowNodeRef>Merge_correctRequest</flowNodeRef>
-			<flowNodeRef>facilityEvidenceUpload</flowNodeRef></lane>
+			<flowNodeRef>facilityEvidenceUpload</flowNodeRef><flowNodeRef>docCorrect</flowNodeRef><flowNodeRef>evidenceFix</flowNodeRef></lane>
 			<lane id="Lane_Applicant" name="متقاضی">
 				<extensionElements>
 					<vp:Extensions>
@@ -1827,10 +1465,10 @@
 						</vp:ModelExtension>
 					</vp:Extensions>
 				</extensionElements>
-				<flowNodeRef>applicant</flowNodeRef>
+				<flowNodeRef>applicant</flowNodeRef><flowNodeRef>reviewDocs</flowNodeRef>
 				<flowNodeRef>consent</flowNodeRef>
 				<flowNodeRef>withdrawn</flowNodeRef>
-			</lane>
+			<flowNodeRef>docChoice</flowNodeRef><flowNodeRef>docWithdraw</flowNodeRef></lane>
 			<lane id="Lane_Executive" name="بالاترین مقام اجرایی واحد">
 				<extensionElements>
 					<vp:Extensions>
@@ -1849,9 +1487,9 @@
 				<flowNodeRef>executive</flowNodeRef>
 				<flowNodeRef>execDecision</flowNodeRef>
 				<flowNodeRef>execRejected</flowNodeRef>
-				<flowNodeRef>exceptionExecutive</flowNodeRef>
+				
 				<flowNodeRef>Merge_executive</flowNodeRef>
-			</lane>
+			<flowNodeRef>docExec</flowNodeRef><flowNodeRef>docExecChoice</flowNodeRef><flowNodeRef>docExecReject</flowNodeRef></lane>
 			<lane id="Lane_HR" name="مدیر سرمایه انسانی">
 				<extensionElements>
 					<vp:Extensions>
@@ -1873,13 +1511,13 @@
 				<flowNodeRef>hrRejected</flowNodeRef>
 				<flowNodeRef>hrFinal</flowNodeRef>
 				<flowNodeRef>finalDecision</flowNodeRef>
-				<flowNodeRef>seen</flowNodeRef>
+				
 				<flowNodeRef>complete</flowNodeRef>
-				<flowNodeRef>exceptionHR</flowNodeRef>
-				<flowNodeRef>exceptionDecision</flowNodeRef>
-				<flowNodeRef>exceptionClosed</flowNodeRef>
+				
+				
+				
 				<flowNodeRef>Lane_HR_BP01</flowNodeRef>
-			<flowNodeRef>facilityEvidenceReview</flowNodeRef><flowNodeRef>facilityEvidenceDecision</flowNodeRef></lane>
+			<flowNodeRef>evidenceReviewMerge</flowNodeRef><flowNodeRef>facilityEvidenceReview</flowNodeRef><flowNodeRef>facilityEvidenceDecision</flowNodeRef><flowNodeRef>docHR</flowNodeRef><flowNodeRef>docHRChoice</flowNodeRef><flowNodeRef>docHRReject</flowNodeRef></lane>
 			<lane id="Lane_Research" name="کارشناس تحقیقات">
 				<extensionElements>
 					<vp:Extensions>
@@ -1913,9 +1551,9 @@
 					</vp:Extensions>
 				</extensionElements>
 				<flowNodeRef>reports</flowNodeRef>
-			</lane>
+			<flowNodeRef>recipients</flowNodeRef><flowNodeRef>behko</flowNodeRef></lane>
 		</laneSet>
-		<userTask completionQuantity="1" id="register" implementation="##unspecified" isForCompensation="false" name="تکمیل درخواست و استعلام اولیه" startQuantity="1">
+		<userTask completionQuantity="1" id="register" implementation="##unspecified" isForCompensation="false" name="ثبت درخواست تسهیلات" startQuantity="1">
 			<extensionElements>
 				<vp:bounds height="100" width="210" x="588" y="190"/>
 				<vp:Extensions>
@@ -1940,66 +1578,9 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Lane_Admin_Flow_1</incoming>
-			<outgoing>Flow_3</outgoing>
-		</userTask>
-		<exclusiveGateway gatewayDirection="Unspecified" id="eligible" name="واجد شرایط دریافت تسهیلات؟">
-			<extensionElements>
-				<vp:bounds height="40" width="40" x="1597" y="220"/>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="IRC0m4WAUOAINgXy"/>
-						<vp:ModelType Value="BPGateway"/>
-						<vp:ParentRef Idref="Lane_Admin"/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969604"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794645367297"/>
-							<vp:StringProperty Name="userID" Value="eligible"/>
-							<vp:ModelProperty Name="gatewayType">
-								<vp:Model id="ID_00600012_4670_2600_2416_001015400005" name="XOR">
-									<vp:VpId Value="4RC0m4WAUOAINgX0"/>
-									<vp:ModelType Value="BPGatewayDataBasedXOR"/>
-									<vp:ModelProperties>
-										<vp:StringProperty Name="pmCreateDateTime" Value="1794644969607"/>
-									</vp:ModelProperties>
-								</vp:Model>
-							</vp:ModelProperty>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-			<incoming>Flow_3</incoming>
-			<outgoing>Flow_4</outgoing>
-			<outgoing>Flow_5</outgoing>
-		</exclusiveGateway>
-		<userTask completionQuantity="1" id="exception" implementation="##unspecified" isForCompensation="false" name="ارجاع استثنا با دلیل و حفظ اخطار" startQuantity="1">
-			<extensionElements>
-				<vp:bounds height="100" width="210" x="1512" y="350"/>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="ERC0m4WAUOAINgX1"/>
-						<vp:ModelType Value="BPTask"/>
-						<vp:ParentRef Idref="Lane_Admin"/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969608"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969941"/>
-							<vp:StringProperty Name="userID" Value="exception"/>
-							<vp:ModelProperty Name="taskType">
-								<vp:Model id="ERC0m4WAUOAINgX1taskType" name="User">
-									<vp:VpId Value="kRC0m4WAUOAINgX2"/>
-									<vp:ModelType Value="BPUserTask"/>
-									<vp:ModelProperties>
-										<vp:StringProperty Name="pmCreateDateTime" Value="1794644969609"/>
-									</vp:ModelProperties>
-								</vp:Model>
-							</vp:ModelProperty>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-			<incoming>Flow_4</incoming>
-			<outgoing>Ex1</outgoing>
-		</userTask>
+			<incoming>Lane_Admin_Flow_1</incoming><outgoing>Flow_3</outgoing></userTask>
+		
+		
 		<userTask completionQuantity="1" id="docs" implementation="##unspecified" isForCompensation="false" name="دریافت و بارگذاری مدارک و مستندات تسهیلات" startQuantity="1">
 			<extensionElements>
 				<vp:bounds height="100" width="210" x="2485" y="190"/>
@@ -2025,10 +1606,9 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_Merge_docs</incoming>
-			<outgoing>Flow_6</outgoing>
-		</userTask>
-		<userTask completionQuantity="1" id="applicant" implementation="##unspecified" isForCompensation="false" name="بررسی و تایید مدارک بارگذاری شده OTP" startQuantity="1">
+			
+			<incoming>Flow_15</incoming><outgoing>Flow_6</outgoing></userTask>
+		<userTask completionQuantity="1" id="applicant" implementation="##unspecified" isForCompensation="false" name="بازبینی اطلاعات اولیه و انتخاب متقاضی" startQuantity="1">
 			<extensionElements>
 				<vp:bounds height="100" width="210" x="2485" y="690"/>
 				<vp:Extensions>
@@ -2053,9 +1633,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_6</incoming>
-			<outgoing>Flow_7</outgoing>
-		</userTask>
+			<incoming>Flow_3</incoming><outgoing>Flow_7</outgoing></userTask>
 		<exclusiveGateway gatewayDirection="Unspecified" id="consent" name="تصمیم صریح متقاضی؟">
 			<extensionElements>
 				<vp:bounds height="40" width="40" x="3032" y="720"/>
@@ -2081,10 +1659,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_7</incoming>
-			<outgoing>Flow_8</outgoing>
-			<outgoing>Flow_9</outgoing>
-		</exclusiveGateway>
+			<incoming>Flow_7</incoming><outgoing>Flow_8</outgoing><outgoing>Flow_9</outgoing></exclusiveGateway>
 		<endEvent id="withdrawn" name="انصراف صریح">
 			<extensionElements>
 				<vp:Extensions>
@@ -2100,9 +1675,8 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_8</incoming>
-		</endEvent>
-		<userTask completionQuantity="1" id="executive" implementation="##unspecified" isForCompensation="false" name="اعلام نظر بالاترین مقام اجرایی واحد" startQuantity="1">
+			<incoming>Flow_8</incoming></endEvent>
+		<userTask completionQuantity="1" id="executive" implementation="##unspecified" isForCompensation="false" name="بررسی اولیه توسط مقام اجرایی" startQuantity="1">
 			<extensionElements>
 				<vp:bounds height="100" width="210" x="3376" y="1180"/>
 				<vp:Extensions>
@@ -2127,9 +1701,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_Merge_executive</incoming>
-			<outgoing>Flow_10</outgoing>
-		</userTask>
+			<incoming>Flow_Merge_executive</incoming><outgoing>Flow_10</outgoing></userTask>
 		<exclusiveGateway gatewayDirection="Unspecified" id="execDecision" name="تایید درخواست؟">
 			<extensionElements>
 				<vp:bounds height="40" width="40" x="3956" y="1210"/>
@@ -2155,11 +1727,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_10</incoming>
-			<outgoing>Flow_11</outgoing>
-			<outgoing>Flow_12</outgoing>
-			<outgoing>ExecutiveReturnForCorrection</outgoing>
-		</exclusiveGateway>
+			<incoming>Flow_10</incoming><outgoing>Flow_11</outgoing><outgoing>Flow_12</outgoing><outgoing>ExecutiveReturnForCorrection</outgoing></exclusiveGateway>
 		<endEvent id="execRejected" name="رد درخواست با دلیل">
 			<extensionElements>
 				<vp:Extensions>
@@ -2175,9 +1743,8 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_11</incoming>
-		</endEvent>
-		<userTask completionQuantity="1" id="hrInitial" implementation="##unspecified" isForCompensation="false" name="بررسی درخواست و اعلام نظر" startQuantity="1">
+			<incoming>Flow_11</incoming></endEvent>
+		<userTask completionQuantity="1" id="hrInitial" implementation="##unspecified" isForCompensation="false" name="نظر اولیه مدیر سرمایه انسانی" startQuantity="1">
 			<extensionElements>
 				<vp:bounds height="100" width="210" x="4300" y="1800"/>
 				<vp:Extensions>
@@ -2202,9 +1769,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_12</incoming>
-			<outgoing>Flow_13</outgoing>
-		</userTask>
+			<incoming>Flow_12</incoming><outgoing>Flow_13</outgoing></userTask>
 		<exclusiveGateway gatewayDirection="Unspecified" id="initialDecision" name="نظر مدیر سرمایه انسانی؟">
 			<extensionElements>
 				<vp:bounds height="40" width="40" x="5032" y="1830"/>
@@ -2230,11 +1795,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_13</incoming>
-			<outgoing>Flow_14</outgoing>
-			<outgoing>Flow_15</outgoing>
-			<outgoing>ReturnForCorrection</outgoing>
-		</exclusiveGateway>
+			<incoming>Flow_13</incoming><outgoing>Flow_14</outgoing><outgoing>Flow_15</outgoing><outgoing>ReturnForCorrection</outgoing></exclusiveGateway>
 		<endEvent id="hrRejected" name="رد با دلیل">
 			<extensionElements>
 				<vp:Extensions>
@@ -2250,8 +1811,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_14</incoming>
-		</endEvent>
+			<incoming>Flow_14</incoming></endEvent>
 		<userTask completionQuantity="1" id="research" implementation="##unspecified" isForCompensation="false" name="انجام و ارسال نتیجه تحقیقات" startQuantity="1">
 			<extensionElements>
 				<vp:bounds height="100" width="210" x="5295" y="2172"/>
@@ -2277,10 +1837,8 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_15</incoming>
-			<outgoing>Flow_16</outgoing>
-		</userTask>
-		<userTask completionQuantity="1" id="hrFinal" implementation="##unspecified" isForCompensation="false" name="بررسی و تصمیم نهایی" startQuantity="1">
+			<incoming>DocsHRYes</incoming><outgoing>Flow_16</outgoing></userTask>
+		<userTask completionQuantity="1" id="hrFinal" implementation="##unspecified" isForCompensation="false" name="تصمیم نهایی؛ تعیین مبلغ مصوب در تأیید" startQuantity="1">
 			<extensionElements>
 				<vp:bounds height="100" width="210" x="5719" y="1800"/>
 				<vp:Extensions>
@@ -2305,9 +1863,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_16</incoming>
-			<outgoing>Flow_17</outgoing>
-		</userTask>
+			<incoming>Flow_16</incoming><outgoing>Flow_17</outgoing></userTask>
 		<exclusiveGateway gatewayDirection="Unspecified" id="finalDecision" name="تأیید نهایی؟">
 			<extensionElements>
 				<vp:bounds height="40" width="40" x="6285" y="1830"/>
@@ -2333,11 +1889,8 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_17</incoming>
-			<outgoing>BP03</outgoing>
-			<outgoing>BP04</outgoing>
-		</exclusiveGateway>
-		<userTask completionQuantity="1" id="reports" implementation="##unspecified" isForCompensation="false" name="ثبت گزارش(های) کارشناس اداری" startQuantity="1">
+			<incoming>Flow_17</incoming><outgoing>BP03</outgoing><outgoing>BP04</outgoing></exclusiveGateway>
+		<userTask completionQuantity="1" id="reports" implementation="##unspecified" isForCompensation="false" name="ثبت گزارش هماهنگی بانکی" startQuantity="1">
 			<extensionElements>
 				<vp:bounds height="100" width="210" x="6682" y="2896"/>
 				<vp:Extensions>
@@ -2362,37 +1915,8 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>BP03</incoming>
-			<outgoing>BP02</outgoing>
-		</userTask>
-		<userTask completionQuantity="1" id="seen" implementation="##unspecified" isForCompensation="false" name="مشاهده نتیجه گزارش(های) کارشناس اداری" startQuantity="1">
-			<extensionElements>
-				<vp:bounds height="100" width="210" x="7086" y="1800"/>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="lRC0m4WAUOAINgYT"/>
-						<vp:ModelType Value="BPTask"/>
-						<vp:ParentRef Idref="Lane_HR"/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969641"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794646088587"/>
-							<vp:StringProperty Name="userID" Value="seen"/>
-							<vp:ModelProperty Name="taskType">
-								<vp:Model id="lRC0m4WAUOAINgYTtaskType" name="User">
-									<vp:VpId Value="VRC0m4WAUOAINgYU"/>
-									<vp:ModelType Value="BPUserTask"/>
-									<vp:ModelProperties>
-										<vp:StringProperty Name="pmCreateDateTime" Value="1794644969642"/>
-									</vp:ModelProperties>
-								</vp:Model>
-							</vp:ModelProperty>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-			<incoming>BP02</incoming>
-			<outgoing>Flow_23</outgoing>
-		</userTask>
+			<incoming>BP03</incoming><outgoing>LockRecipients</outgoing></userTask>
+		
 		<endEvent id="complete" name="پایان گردش درخواست تسهیلات">
 			<extensionElements>
 				<vp:Extensions>
@@ -2408,8 +1932,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>EvidenceFlow_finish</incoming>
-		</endEvent>
+			<incoming>EvidenceFlow_finish</incoming></endEvent>
 		<userTask completionQuantity="1" id="correctRequest" implementation="##unspecified" isForCompensation="false" name="اصلاح اطلاعات با شرح الزامی" startQuantity="1">
 			<extensionElements>
 				<vp:bounds height="100" width="210" x="4720" y="339"/>
@@ -2435,140 +1958,12 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_Merge_correctRequest</incoming>
-			<outgoing>ResubmitCorrection</outgoing>
-		</userTask>
-		<userTask completionQuantity="1" id="exceptionExecutive" implementation="##unspecified" isForCompensation="false" name="ارجاع استثنا با دلیل" startQuantity="1">
-			<extensionElements>
-				<vp:bounds height="100" width="210" x="1512" y="1340"/>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="mxC0m4WAUOAINgYy"/>
-						<vp:ModelType Value="BPTask"/>
-						<vp:ParentRef Idref="Lane_Executive"/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969689"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969940"/>
-							<vp:StringProperty Name="userID" Value="exceptionExecutive"/>
-							<vp:ModelProperty Name="taskType">
-								<vp:Model id="mxC0m4WAUOAINgYytaskType" name="User">
-									<vp:VpId Value="WxC0m4WAUOAINgYz"/>
-									<vp:ModelType Value="BPUserTask"/>
-									<vp:ModelProperties>
-										<vp:StringProperty Name="pmCreateDateTime" Value="1794644969690"/>
-									</vp:ModelProperties>
-								</vp:Model>
-							</vp:ModelProperty>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-			<incoming>Ex1</incoming>
-			<outgoing>Ex2</outgoing>
-		</userTask>
-		<userTask completionQuantity="1" id="exceptionHR" implementation="##unspecified" isForCompensation="false" name="تصمیم استثنا با دلیل و نظر مشروط کارگروه" startQuantity="1">
-			<extensionElements>
-				<vp:bounds height="100" width="210" x="1512" y="1840"/>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="WxC0m4WAUOAINgY0"/>
-						<vp:ModelType Value="BPTask"/>
-						<vp:ParentRef Idref="Lane_HR"/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969690"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969936"/>
-							<vp:StringProperty Name="userID" Value="exceptionHR"/>
-							<vp:ModelProperty Name="taskType">
-								<vp:Model id="WxC0m4WAUOAINgY0taskType" name="User">
-									<vp:VpId Value="2xC0m4WAUOAINgY1"/>
-									<vp:ModelType Value="BPUserTask"/>
-									<vp:ModelProperties>
-										<vp:StringProperty Name="pmCreateDateTime" Value="1794644969691"/>
-									</vp:ModelProperties>
-								</vp:Model>
-							</vp:ModelProperty>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-			<incoming>Ex2</incoming>
-			<outgoing>Ex3</outgoing>
-		</userTask>
-		<exclusiveGateway gatewayDirection="Unspecified" id="exceptionDecision" name="مجوز ادامه با حفظ عدم احراز؟">
-			<extensionElements>
-				<vp:bounds height="40" width="40" x="2125" y="1870"/>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="OxC0m4WAUOAINgY2"/>
-						<vp:ModelType Value="BPGateway"/>
-						<vp:ParentRef Idref="Lane_HR"/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969692"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969935"/>
-							<vp:StringProperty Name="userID" Value="exceptionDecision"/>
-							<vp:ModelProperty Name="gatewayType">
-								<vp:Model id="ID_24600012_4670_2600_2416_001015400012" name="XOR">
-									<vp:VpId Value="OxC0m4WAUOAINgY3"/>
-									<vp:ModelType Value="BPGatewayDataBasedXOR"/>
-									<vp:ModelProperties>
-										<vp:StringProperty Name="pmCreateDateTime" Value="1794644969692"/>
-									</vp:ModelProperties>
-								</vp:Model>
-							</vp:ModelProperty>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-			<incoming>Ex3</incoming>
-			<outgoing>Ex4</outgoing>
-			<outgoing>Ex5</outgoing>
-		</exclusiveGateway>
-		<endEvent id="exceptionClosed" name="بسته‌شدن درخواست استثنا">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="uxC0m4WAUOAINgY4"/>
-						<vp:ModelType Value="BPEndEvent"/>
-						<vp:ParentRef Idref="Lane_HR"/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969693"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969941"/>
-							<vp:StringProperty Name="userID" Value="exceptionClosed"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-			<incoming>Ex5</incoming>
-		</endEvent>
-		<exclusiveGateway gatewayDirection="Converging" id="Merge_docs" name="">
-			<extensionElements>
-				<vp:bounds height="40" width="40" x="2126" y="220"/>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="pxC0m4WAUOAINgY."/>
-						<vp:ModelType Value="BPGateway"/>
-						<vp:ParentRef Idref="Lane_Admin"/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969701"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969936"/>
-							<vp:StringProperty Name="userID" Value="Merge_docs"/>
-							<vp:ModelProperty Name="gatewayType">
-								<vp:Model id="ID_64600012_4670_2600_2416_001015400013" name="XOR">
-									<vp:VpId Value="pxC0m4WAUOAINgY_"/>
-									<vp:ModelType Value="BPGatewayDataBasedXOR"/>
-									<vp:ModelProperties>
-										<vp:StringProperty Name="pmCreateDateTime" Value="1794644969701"/>
-									</vp:ModelProperties>
-								</vp:Model>
-							</vp:ModelProperty>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-			<incoming>Flow_5</incoming>
-			<incoming>Ex4</incoming>
-			<outgoing>Flow_Merge_docs</outgoing>
-		</exclusiveGateway>
+			<incoming>Flow_Merge_correctRequest</incoming><outgoing>ResubmitCorrection</outgoing></userTask>
+		
+		
+		
+		
+		
 		<exclusiveGateway gatewayDirection="Converging" id="Merge_executive" name="">
 			<extensionElements>
 				<vp:bounds height="40" width="40" x="3032" y="1202"/>
@@ -2594,10 +1989,7 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>Flow_9</incoming>
-			<incoming>ResubmitCorrection</incoming>
-			<outgoing>Flow_Merge_executive</outgoing>
-		</exclusiveGateway>
+			<incoming>Flow_9</incoming><incoming>ResubmitCorrection</incoming><outgoing>Flow_Merge_executive</outgoing></exclusiveGateway>
 		<exclusiveGateway gatewayDirection="Converging" id="Merge_correctRequest" name="">
 			<extensionElements>
 				<vp:bounds height="40" width="40" x="4386" y="370"/>
@@ -2623,27 +2015,9 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>ReturnForCorrection</incoming>
-			<incoming>ExecutiveReturnForCorrection</incoming>
-			<outgoing>Flow_Merge_correctRequest</outgoing>
-		</exclusiveGateway>
-		<sequenceFlow id="Flow_4" name="خیر" sourceRef="eligible" targetRef="exception">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="nRC0m4WAUOAINgYZ"/>
-						<vp:ModelType Value="BPSequenceFlow"/>
-						<vp:ParentRef/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969657"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969931"/>
-							<vp:StringProperty Name="userID" Value="Flow_4"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-		</sequenceFlow>
-		<sequenceFlow id="Flow_23" name="ارسال برای بارگذاری اسناد مثبته" sourceRef="seen" targetRef="facilityEvidenceUpload">
+			<incoming>ExecutiveReturnForCorrection</incoming><incoming>ReturnForCorrection</incoming><outgoing>Flow_Merge_correctRequest</outgoing></exclusiveGateway>
+		
+		<sequenceFlow id="Flow_23" name="ارسال مستقیم به سرپرست اداری" sourceRef="behko" targetRef="facilityEvidenceUpload">
 			<extensionElements>
 				<vp:Extensions>
 					<vp:ModelExtension>
@@ -2659,22 +2033,7 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="Ex5" name="بستن با دلیل" sourceRef="exceptionDecision" targetRef="exceptionClosed">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="xxC0m4WAUOAINgY9"/>
-						<vp:ModelType Value="BPSequenceFlow"/>
-						<vp:ParentRef/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969699"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969935"/>
-							<vp:StringProperty Name="userID" Value="Ex5"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-		</sequenceFlow>
+		
 		<sequenceFlow id="Flow_7" name="اقدام صریح" sourceRef="applicant" targetRef="consent">
 			<extensionElements>
 				<vp:Extensions>
@@ -2739,38 +2098,8 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="Flow_5" name="بله" sourceRef="eligible" targetRef="Merge_docs">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="XRC0m4WAUOAINgYa"/>
-						<vp:ModelType Value="BPSequenceFlow"/>
-						<vp:ParentRef/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969658"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969936"/>
-							<vp:StringProperty Name="userID" Value="Flow_5"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-		</sequenceFlow>
-		<sequenceFlow id="Ex3" name="ثبت تصمیم" sourceRef="exceptionHR" targetRef="exceptionDecision">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value=".xC0m4WAUOAINgY7"/>
-						<vp:ModelType Value="BPSequenceFlow"/>
-						<vp:ParentRef/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969696"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969935"/>
-							<vp:StringProperty Name="userID" Value="Ex3"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-		</sequenceFlow>
+		
+		
 		<sequenceFlow id="Flow_8" name="انصراف" sourceRef="consent" targetRef="withdrawn">
 			<extensionElements>
 				<vp:Extensions>
@@ -2819,23 +2148,8 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="Ex2" name="ارجاع با دلیل" sourceRef="exceptionExecutive" targetRef="exceptionHR">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value=".xC0m4WAUOAINgY6"/>
-						<vp:ModelType Value="BPSequenceFlow"/>
-						<vp:ParentRef/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969695"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969936"/>
-							<vp:StringProperty Name="userID" Value="Ex2"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-		</sequenceFlow>
-		<sequenceFlow id="Flow_9" name="تأیید با OTP معتبر" sourceRef="consent" targetRef="Merge_executive">
+		
+		<sequenceFlow id="Flow_9" name="تأیید اطلاعات با OTP" sourceRef="consent" targetRef="Merge_executive">
 			<extensionElements>
 				<vp:Extensions>
 					<vp:ModelExtension>
@@ -2851,7 +2165,7 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="Flow_15" name="تایید اولیه و ارجاع جهت کارشناس تحقیقات" sourceRef="initialDecision" targetRef="research">
+		<sequenceFlow id="Flow_15" name="تأیید اولیه؛ ارجاع به سرپرست اداری" sourceRef="initialDecision" targetRef="docs">
 			<extensionElements>
 				<vp:Extensions>
 					<vp:ModelExtension>
@@ -2883,7 +2197,7 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="Flow_6" name="" sourceRef="docs" targetRef="applicant">
+		<userTask id="reviewDocs" name="بازبینی مدارک و شش بند تعهدنامه"><incoming>Flow_6</incoming><outgoing>Flow_ReviewAccept</outgoing></userTask><sequenceFlow id="Flow_ReviewAccept" name="" sourceRef="reviewDocs" targetRef="docChoice"/><sequenceFlow id="Flow_6" name="" sourceRef="docs" targetRef="reviewDocs">
 			<extensionElements>
 				<vp:Extensions>
 					<vp:ModelExtension>
@@ -2915,22 +2229,7 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="Ex1" name="ارجاع با دلیل" sourceRef="exception" targetRef="exceptionExecutive">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="exC0m4WAUOAINgY5"/>
-						<vp:ModelType Value="BPSequenceFlow"/>
-						<vp:ParentRef/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969694"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969939"/>
-							<vp:StringProperty Name="userID" Value="Ex1"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-		</sequenceFlow>
+		
 		<sequenceFlow id="ExecutiveReturnForCorrection" name="اصلاح درخواست" sourceRef="execDecision" targetRef="Merge_correctRequest">
 			<extensionElements>
 				<vp:Extensions>
@@ -2947,7 +2246,7 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="ResubmitCorrection" name="ارسال اصلاحات جهت بررسی بالاترین مقام اجرایی واحد" sourceRef="correctRequest" targetRef="Merge_executive">
+		<sequenceFlow id="ResubmitCorrection" name="ارسال مجدد بدون تکرار OTP" sourceRef="correctRequest" targetRef="Merge_executive">
 			<extensionElements>
 				<vp:Extensions>
 					<vp:ModelExtension>
@@ -2963,7 +2262,7 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="ReturnForCorrection" name="" sourceRef="initialDecision" targetRef="Merge_correctRequest">
+		<sequenceFlow id="ReturnForCorrection" name="اصلاح با دلیل" sourceRef="initialDecision" targetRef="Merge_correctRequest">
 			<extensionElements>
 				<vp:Extensions>
 					<vp:ModelExtension>
@@ -2979,38 +2278,8 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="Ex4" name="مجوز ادامه؛ eligible=false محفوظ" sourceRef="exceptionDecision" targetRef="Merge_docs">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="hxC0m4WAUOAINgY8"/>
-						<vp:ModelType Value="BPSequenceFlow"/>
-						<vp:ParentRef/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969697"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969935"/>
-							<vp:StringProperty Name="userID" Value="Ex4"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-		</sequenceFlow>
-		<sequenceFlow id="Flow_Merge_docs" name="" sourceRef="Merge_docs" targetRef="docs">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="5xC0m4WAUOAINgZA"/>
-						<vp:ModelType Value="BPSequenceFlow"/>
-						<vp:ParentRef/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794644969703"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794644969933"/>
-							<vp:StringProperty Name="userID" Value="Flow_Merge_docs"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-		</sequenceFlow>
+		
+		
 		<sequenceFlow id="Flow_Merge_executive" name="" sourceRef="Merge_executive" targetRef="executive">
 			<extensionElements>
 				<vp:Extensions>
@@ -3076,9 +2345,8 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<outgoing>Lane_Admin_Flow_1</outgoing>
-		</startEvent>
-		<sequenceFlow id="Flow_3" name="OTP  معتبر" sourceRef="register" targetRef="eligible">
+			<outgoing>Lane_Admin_Flow_1</outgoing></startEvent>
+		<sequenceFlow id="Flow_3" name="با هر نتیجه؛ حفظ اخطار عدم احراز" sourceRef="register" targetRef="applicant">
 			<extensionElements>
 				<vp:Extensions>
 					<vp:ModelExtension>
@@ -3094,22 +2362,7 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-		<sequenceFlow id="BP02" name="" sourceRef="reports" targetRef="seen">
-			<extensionElements>
-				<vp:Extensions>
-					<vp:ModelExtension>
-						<vp:VpId Value="ZAe8m4WAUOAINgyR"/>
-						<vp:ModelType Value="BPSequenceFlow"/>
-						<vp:ParentRef/>
-						<vp:ModelProperties>
-							<vp:StringProperty Name="pmCreateDateTime" Value="1794646073382"/>
-							<vp:StringProperty Name="pmLastModified" Value="1794646088587"/>
-							<vp:StringProperty Name="userID" Value="BP02"/>
-						</vp:ModelProperties>
-					</vp:ModelExtension>
-				</vp:Extensions>
-			</extensionElements>
-		</sequenceFlow>
+		
 		<sequenceFlow id="BP03" name="تایید است" sourceRef="finalDecision" targetRef="reports">
 			<extensionElements>
 				<vp:Extensions>
@@ -3142,9 +2395,8 @@
 					</vp:ModelExtension>
 				</vp:Extensions>
 			</extensionElements>
-			<incoming>BP04</incoming>
-		</endEvent>
-		<sequenceFlow id="BP04" name="" sourceRef="finalDecision" targetRef="Lane_HR_BP01">
+			<incoming>BP04</incoming></endEvent>
+		<sequenceFlow id="BP04" name="رد با دلیل" sourceRef="finalDecision" targetRef="Lane_HR_BP01">
 			<extensionElements>
 				<vp:Extensions>
 					<vp:ModelExtension>
@@ -3160,39 +2412,34 @@
 				</vp:Extensions>
 			</extensionElements>
 		</sequenceFlow>
-	<userTask id="facilityEvidenceUpload" name="بارگذاری اسناد مثبته تسهیلات دریافت شده"><incoming>Flow_23</incoming><incoming>EvidenceFlow_return</incoming><outgoing>EvidenceFlow_submit</outgoing></userTask><userTask id="facilityEvidenceReview" name="بررسی اسناد مثبته تسهیلات دریافت شده و تصمیم نهایی"><incoming>EvidenceFlow_submit</incoming><outgoing>EvidenceFlow_decide</outgoing></userTask><exclusiveGateway id="facilityEvidenceDecision" name="اسناد مثبته کامل و مورد تأیید است؟" default="EvidenceFlow_return"><incoming>EvidenceFlow_decide</incoming><outgoing>EvidenceFlow_finish</outgoing><outgoing>EvidenceFlow_return</outgoing></exclusiveGateway><sequenceFlow id="EvidenceFlow_submit" name="اتمام بارگذاری / ارسال مجدد پس از اصلاح" sourceRef="facilityEvidenceUpload" targetRef="facilityEvidenceReview"/><sequenceFlow id="EvidenceFlow_decide" name="" sourceRef="facilityEvidenceReview" targetRef="facilityEvidenceDecision"/><sequenceFlow id="EvidenceFlow_finish" name="تأیید؛ پایان و اتمام درخواست" sourceRef="facilityEvidenceDecision" targetRef="complete"><conditionExpression xsi:type="tFormalExpression">evidenceApproved = true</conditionExpression></sequenceFlow><sequenceFlow id="EvidenceFlow_return" name="نیازمند اصلاح؛ با ذکر دلیل" sourceRef="facilityEvidenceDecision" targetRef="facilityEvidenceUpload"/></process>
+	<userTask id="facilityEvidenceUpload" name="بارگذاری اسناد مالکیت یا ساخت مسکن"><incoming>Flow_23</incoming><outgoing>EvidenceFlow_submit</outgoing></userTask><exclusiveGateway id="evidenceReviewMerge" gatewayDirection="Converging"><incoming>EvidenceFlow_submit</incoming><incoming>EvidenceResend</incoming><outgoing>EvidenceFlow_toReview</outgoing></exclusiveGateway><userTask id="facilityEvidenceReview" name="بررسی اسناد مالکیت یا ساخت مسکن و تصمیم نهایی"><incoming>EvidenceFlow_toReview</incoming><outgoing>EvidenceFlow_decide</outgoing></userTask><sequenceFlow id="EvidenceFlow_toReview" sourceRef="evidenceReviewMerge" targetRef="facilityEvidenceReview"/><exclusiveGateway id="facilityEvidenceDecision" name="اسناد مالکیت یا ساخت مسکن کامل و مورد تأیید است؟" default="EvidenceFlow_return"><incoming>EvidenceFlow_decide</incoming><outgoing>EvidenceFlow_finish</outgoing><outgoing>EvidenceFlow_return</outgoing></exclusiveGateway><sequenceFlow id="EvidenceFlow_submit" name="اتمام بارگذاری و ارسال اسناد" sourceRef="facilityEvidenceUpload" targetRef="evidenceReviewMerge"/><sequenceFlow id="EvidenceFlow_decide" name="" sourceRef="facilityEvidenceReview" targetRef="facilityEvidenceDecision"/><sequenceFlow id="EvidenceFlow_finish" name="تأیید نهایی و پایان فرایند" sourceRef="facilityEvidenceDecision" targetRef="complete"><conditionExpression xsi:type="tFormalExpression">evidenceApproved = true</conditionExpression></sequenceFlow><sequenceFlow id="EvidenceFlow_return" name="بازگشت با دلیل" sourceRef="facilityEvidenceDecision" targetRef="evidenceFix"/><exclusiveGateway id="docChoice" name="تصمیم متقاضی درباره مدارک؟"><incoming>Flow_ReviewAccept</incoming><outgoing>DocsStop</outgoing><outgoing>DocsSigned</outgoing></exclusiveGateway><endEvent id="docWithdraw" name="انصراف صریح"><incoming>DocsStop</incoming></endEvent><userTask id="docExec" name="بررسی مدارک توسط بالاترین مقام اجرایی"><incoming>DocsSigned</incoming><incoming>DocsResend</incoming><outgoing>DocsExecOpinion</outgoing></userTask><exclusiveGateway id="docExecChoice" name="نظر مقام اجرایی؟"><incoming>DocsExecOpinion</incoming><outgoing>DocsExecNo</outgoing><outgoing>DocsExecYes</outgoing><outgoing>DocsExecEdit</outgoing></exclusiveGateway><endEvent id="docExecReject" name="رد با دلیل"><incoming>DocsExecNo</incoming></endEvent><userTask id="docHR" name="بررسی مدارک توسط مدیر سرمایه انسانی"><incoming>DocsExecYes</incoming><outgoing>DocsHRDecision</outgoing></userTask><exclusiveGateway id="docHRChoice" name="نظر مدیر درباره مدارک؟"><incoming>DocsHRDecision</incoming><outgoing>DocsHRNo</outgoing><outgoing>DocsHREdit</outgoing><outgoing>DocsHRYes</outgoing></exclusiveGateway><endEvent id="docHRReject" name="رد با دلیل"><incoming>DocsHRNo</incoming></endEvent><userTask id="docCorrect" name="اصلاح پرونده و ثبت شرح اصلاحات"><incoming>DocsExecEdit</incoming><incoming>DocsHREdit</incoming><outgoing>DocsResend</outgoing></userTask><sequenceFlow id="DocsStop" sourceRef="docChoice" targetRef="docWithdraw" name="انصراف"/><sequenceFlow id="DocsSigned" sourceRef="docChoice" targetRef="docExec" name="تأیید مدارک و تعهدنامه با OTP"/><sequenceFlow id="DocsExecOpinion" sourceRef="docExec" targetRef="docExecChoice" name=""/><sequenceFlow id="DocsExecNo" sourceRef="docExecChoice" targetRef="docExecReject" name="رد"/><sequenceFlow id="DocsExecYes" sourceRef="docExecChoice" targetRef="docHR" name="تأیید"/><sequenceFlow id="DocsExecEdit" sourceRef="docExecChoice" targetRef="docCorrect" name="اصلاح با دلیل"/><sequenceFlow id="DocsHRDecision" sourceRef="docHR" targetRef="docHRChoice" name=""/><sequenceFlow id="DocsHRNo" sourceRef="docHRChoice" targetRef="docHRReject" name="رد"/><sequenceFlow id="DocsHREdit" sourceRef="docHRChoice" targetRef="docCorrect" name="اصلاح با دلیل"/><sequenceFlow id="DocsResend" sourceRef="docCorrect" targetRef="docExec" name="ارسال مجدد بدون تکرار OTP"/><sequenceFlow id="DocsHRYes" sourceRef="docHRChoice" targetRef="research" name="تأیید و ارجاع به تحقیقات"/><userTask id="recipients" name="انتخاب و ثبت نهایی دریافت‌کنندگان"><incoming>LockRecipients</incoming><outgoing>Beregistered</outgoing></userTask><userTask id="behko" name="ثبت آزمایشی آخرین گزارش در بهکو"><incoming>Beregistered</incoming><outgoing>Flow_23</outgoing></userTask><sequenceFlow id="LockRecipients" sourceRef="reports" targetRef="recipients" name=""/><sequenceFlow id="Beregistered" sourceRef="recipients" targetRef="behko" name=""/><userTask id="evidenceFix" name="اصلاح اسناد مالکیت یا ساخت مسکن"><incoming>EvidenceFlow_return</incoming><outgoing>EvidenceResend</outgoing></userTask><sequenceFlow id="EvidenceResend" sourceRef="evidenceFix" targetRef="evidenceReviewMerge" name="ارسال مجدد اسناد اصلاح‌شده"/><textAnnotation id="Note_HR_Responsibility"><text>مسئولیت بررسی درخواست‌های هلدینگ پایتخت در جایگاه مدیر سرمایه انسانی بر عهدهٔ وفا سلیمیان است. برای درخواست‌های قشم و هلدینگ گیتی، این مسئولیت بر عهدهٔ محمد کرمی است.</text></textAnnotation></process>
 	<bpmndi:BPMNDiagram id="diagram-Diagram" name="گردش درخواست تسهیلات مسکن">
 		<bpmndi:BPMNPlane bpmnElement="collaboration-Diagram" id="plane-Diagram">
 			<bpmndi:BPMNShape bpmnElement="Lane_Admin" id="DI_Lane_Admin" isHorizontal="true">
-				<omgdc:Bounds height="500" width="10020" x="66" y="60"/>
+				<omgdc:Bounds height="500" width="12820" x="66" y="60"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="Lane_Applicant" id="DI_Lane_Applicant" isHorizontal="true">
-				<omgdc:Bounds height="500" width="10020" x="66" y="560"/>
+				<omgdc:Bounds height="500" width="12820" x="66" y="560"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="Lane_Executive" id="DI_Lane_Executive" isHorizontal="true">
-				<omgdc:Bounds height="490" width="10020" x="66" y="1060"/>
+				<omgdc:Bounds height="490" width="12820" x="66" y="1060"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="Lane_HR" id="DI_Lane_HR" isHorizontal="true">
-				<omgdc:Bounds height="500" width="10020" x="66" y="1550"/>
+				<omgdc:Bounds height="500" width="12820" x="66" y="1550"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="Lane_Research" id="DI_Lane_Research" isHorizontal="true">
-				<omgdc:Bounds height="490" width="10020" x="66" y="2050"/>
+				<omgdc:Bounds height="490" width="12820" x="66" y="2050"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="Lane_Officer" id="DI_Lane_Officer" isHorizontal="true">
-				<omgdc:Bounds height="500" width="10020" x="66" y="2540"/>
+				<omgdc:Bounds height="500" width="12820" x="66" y="2540"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="register" id="DI_register">
 				<omgdc:Bounds height="100" width="210" x="588" y="190"/>
 			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="eligible" id="DI_eligible">
-				<omgdc:Bounds height="40" width="40" x="1597" y="220"/>
-                <bpmndi:BPMNLabel><omgdc:Bounds x="1537" y="162" width="160" height="50"/></bpmndi:BPMNLabel>
-			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="exception" id="DI_exception">
-				<omgdc:Bounds height="100" width="210" x="1512" y="350"/>
-			</bpmndi:BPMNShape>
+			
+			
 			<bpmndi:BPMNShape bpmnElement="docs" id="DI_docs">
-				<omgdc:Bounds height="100" width="210" x="2485" y="190"/>
+				<omgdc:Bounds height="100" width="210" x="5270" y="190"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="applicant" id="DI_applicant">
 				<omgdc:Bounds height="100" width="210" x="2485" y="690"/>
@@ -3202,7 +2449,7 @@
 			<bpmndi:BPMNLabel><omgdc:Bounds x="2972" y="662" width="160" height="50"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="withdrawn" id="DI_withdrawn">
 				<omgdc:Bounds height="40" width="40" x="3461" y="720"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="3401" y="768" width="160" height="50"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="3366.0" y="766.0" width="230" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="executive" id="DI_executive">
 				<omgdc:Bounds height="100" width="210" x="3376" y="1180"/>
 			</bpmndi:BPMNShape>
@@ -3211,158 +2458,100 @@
 			<bpmndi:BPMNLabel><omgdc:Bounds x="3984" y="1236" width="110" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="execRejected" id="DI_execRejected">
 				<omgdc:Bounds height="40" width="40" x="4366" y="1210"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="4306" y="1258" width="160" height="50"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="4271.0" y="1256.0" width="230" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="hrInitial" id="DI_hrInitial">
 				<omgdc:Bounds height="100" width="210" x="4300" y="1800"/>
 			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="initialDecision" id="DI_initialDecision">
-				<omgdc:Bounds height="40" width="40" x="5032" y="1830"/>
-			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="hrRejected" id="DI_hrRejected">
-				<omgdc:Bounds height="25" width="22" x="5402" y="1837"/>
-			</bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="initialDecision" id="DI_initialDecision"><omgdc:Bounds height="40" width="40" x="5032" y="1660"/><bpmndi:BPMNLabel><omgdc:Bounds x="5063" y="1610" width="220" height="40"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+			<bpmndi:BPMNShape bpmnElement="hrRejected" id="DI_hrRejected"><omgdc:Bounds height="25" width="22" x="5041" y="1780"/><bpmndi:BPMNLabel><omgdc:Bounds x="4937.0" y="1811.0" width="230" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="research" id="DI_research">
-				<omgdc:Bounds height="100" width="210" x="5295" y="2172"/>
+				<omgdc:Bounds height="100" width="210" x="8095.0" y="2172"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="hrFinal" id="DI_hrFinal">
-				<omgdc:Bounds height="100" width="210" x="5719" y="1800"/>
+				<omgdc:Bounds height="100" width="210" x="8519.0" y="1800"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="finalDecision" id="DI_finalDecision">
-				<omgdc:Bounds height="40" width="40" x="6285" y="1830"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="6337" y="1834" width="120" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
+				<omgdc:Bounds height="40" width="40" x="9085.0" y="1830"/>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="9137.0" y="1834" width="120" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="reports" id="DI_reports">
-				<omgdc:Bounds height="100" width="210" x="6682" y="2896"/>
+				<omgdc:Bounds height="100" width="210" x="9482.0" y="2896"/>
 			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="seen" id="DI_seen">
-				<omgdc:Bounds height="100" width="210" x="7086" y="1800"/>
-			</bpmndi:BPMNShape>
+			
 			<bpmndi:BPMNShape bpmnElement="complete" id="DI_complete">
-				<omgdc:Bounds height="40" width="40" x="9700" y="1830"/>
-			</bpmndi:BPMNShape>
+				<omgdc:Bounds height="40" width="40" x="12500.0" y="1830"/>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="12405.0" y="1876.0" width="230" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="correctRequest" id="DI_correctRequest">
 				<omgdc:Bounds height="100" width="210" x="4720" y="339"/>
 			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="exceptionExecutive" id="DI_exceptionExecutive">
-				<omgdc:Bounds height="100" width="210" x="1512" y="1340"/>
-			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="exceptionHR" id="DI_exceptionHR">
-				<omgdc:Bounds height="100" width="210" x="1512" y="1840"/>
-			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="exceptionDecision" id="DI_exceptionDecision">
-				<omgdc:Bounds height="40" width="40" x="2125" y="1870"/>
-			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="exceptionClosed" id="DI_exceptionClosed">
-				<omgdc:Bounds height="40" width="40" x="2570" y="1870"/>
-			</bpmndi:BPMNShape>
-			<bpmndi:BPMNShape bpmnElement="Merge_docs" id="DI_Merge_docs">
-				<omgdc:Bounds height="40" width="40" x="2126" y="220"/>
-			</bpmndi:BPMNShape>
+			
+			
+			
+			
+			
 			<bpmndi:BPMNShape bpmnElement="Merge_executive" id="DI_Merge_executive">
 				<omgdc:Bounds height="40" width="40" x="3032" y="1202"/>
 			</bpmndi:BPMNShape>
 			<bpmndi:BPMNShape bpmnElement="Merge_correctRequest" id="DI_Merge_correctRequest">
 				<omgdc:Bounds height="40" width="40" x="4386" y="370"/>
 			</bpmndi:BPMNShape>
-			<bpmndi:BPMNEdge bpmnElement="Flow_4" id="DI_Flow_4">
-				<omgdi:waypoint x="1616" y="259"/>
-				<omgdi:waypoint x="1616" y="349"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="1586" y="290" width="60" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Ex5" id="DI_Ex5">
-				<omgdi:waypoint x="2165" y="1890"/>
-				<omgdi:waypoint x="2570" y="1890"/>
-			</bpmndi:BPMNEdge>
+			
+			
 			<bpmndi:BPMNEdge bpmnElement="Flow_7" id="DI_Flow_7">
 				<omgdi:waypoint x="2695" y="740"/>
 				<omgdi:waypoint x="3031" y="740"/>
-			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="2806.0" y="724.0" width="114" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
 			<bpmndi:BPMNEdge bpmnElement="Flow_17" id="DI_Flow_17">
-				<omgdi:waypoint x="5930" y="1850"/>
-				<omgdi:waypoint x="6285" y="1850"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="5935" y="1812" width="345" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+				<omgdi:waypoint x="8730.0" y="1850"/>
+				<omgdi:waypoint x="9085.0" y="1850"/>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="8720.0" y="1834.0" width="375" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
 			<bpmndi:BPMNEdge bpmnElement="Flow_10" id="DI_Flow_10">
 				<omgdi:waypoint x="3586" y="1230"/>
 				<omgdi:waypoint x="3956" y="1230"/>
 			</bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Flow_13" id="DI_Flow_13">
-				<omgdi:waypoint x="4509" y="1850"/>
-				<omgdi:waypoint x="5032" y="1850"/>
-			</bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Flow_5" id="DI_Flow_5">
-				<omgdi:waypoint x="1636" y="239"/>
-				<omgdi:waypoint x="2127" y="239"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="1851.5" y="211" width="60" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Ex3" id="DI_Ex3">
-				<omgdi:waypoint x="1722" y="1890"/>
-				<omgdi:waypoint x="2125" y="1890"/>
-			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="Flow_13" id="DI_Flow_13"><omgdi:waypoint x="4510" y="1850"/><omgdi:waypoint x="5310" y="1850"/><omgdi:waypoint x="5310" y="1680"/><omgdi:waypoint x="5072" y="1680"/></bpmndi:BPMNEdge>
+			
+			
 			<bpmndi:BPMNEdge bpmnElement="Flow_8" id="DI_Flow_8">
 				<omgdi:waypoint x="3072" y="740"/>
 				<omgdi:waypoint x="3461" y="740"/>
-			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="3227.5" y="724.0" width="78" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
 			<bpmndi:BPMNEdge bpmnElement="Flow_11" id="DI_Flow_11">
 				<omgdi:waypoint x="3995" y="1229"/>
 				<omgdi:waypoint x="4366" y="1229"/>
-			</bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Flow_14" id="DI_Flow_14">
-				<omgdi:waypoint x="5072" y="1850"/>
-				<omgdi:waypoint x="5402" y="1850"/>
-			</bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Ex2" id="DI_Ex2">
-				<omgdi:waypoint x="1617" y="1440"/>
-				<omgdi:waypoint x="1617" y="1840"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="1537" y="1624" width="160" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="4096.5" y="1213.0" width="168" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="Flow_14" id="DI_Flow_14"><omgdi:waypoint x="5052" y="1700"/><omgdi:waypoint x="5052" y="1780"/><bpmndi:BPMNLabel><omgdc:Bounds x="4936.5" y="1724.0" width="231" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			
 			<bpmndi:BPMNEdge bpmnElement="Flow_9" id="DI_Flow_9">
 				<omgdi:waypoint x="3051" y="760"/>
 				<omgdi:waypoint x="3051" y="1203"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="2931" y="965.5" width="240" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Flow_15" id="DI_Flow_15">
-				<omgdi:waypoint x="5049" y="1867"/>
-				<omgdi:waypoint x="5049" y="2222"/>
-				<omgdi:waypoint x="5294" y="2222"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="4934" y="2016.5" width="230" height="56"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="2949.0" y="965.5" width="204" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="Flow_15" id="DI_Flow_15"><omgdi:waypoint x="5052" y="1660"/><omgdi:waypoint x="5052" y="330"/><omgdi:waypoint x="5375" y="330"/><omgdi:waypoint x="5375" y="290"/><bpmndi:BPMNLabel><omgdc:Bounds x="5054.96" y="314.0" width="330" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
 			<bpmndi:BPMNEdge bpmnElement="Flow_12" id="DI_Flow_12">
 				<omgdi:waypoint x="3976" y="1249"/>
 				<omgdi:waypoint x="3976" y="1849"/>
 				<omgdi:waypoint x="4300" y="1849"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="3946" y="1535" width="60" height="28"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Flow_6" id="DI_Flow_6">
-				<omgdi:waypoint x="2590" y="289"/>
-				<omgdi:waypoint x="2590" y="689"/>
-			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="4112.5" y="1833.0" width="51" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			<bpmndi:BPMNShape bpmnElement="reviewDocs" id="DI_reviewDocs"><omgdc:Bounds x="5480" y="650" width="210" height="100"/></bpmndi:BPMNShape><bpmndi:BPMNEdge bpmnElement="Flow_6" id="DI_Flow_6"><omgdi:waypoint x="5480" y="240"/><omgdi:waypoint x="5585" y="240"/><omgdi:waypoint x="5585" y="650"/></bpmndi:BPMNEdge><bpmndi:BPMNEdge bpmnElement="Flow_ReviewAccept" id="DI_Flow_ReviewAccept"><omgdi:waypoint x="5690" y="700"/><omgdi:waypoint x="6010" y="700"/></bpmndi:BPMNEdge>
 			<bpmndi:BPMNEdge bpmnElement="Flow_16" id="DI_Flow_16">
-				<omgdi:waypoint x="5505" y="2220"/>
-				<omgdi:waypoint x="5822" y="2220"/>
-				<omgdi:waypoint x="5822" y="1900"/>
+				<omgdi:waypoint x="8305.0" y="2220"/>
+				<omgdi:waypoint x="8622.0" y="2220"/>
+				<omgdi:waypoint x="8622.0" y="1900"/>
 			</bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Ex1" id="DI_Ex1">
-				<omgdi:waypoint x="1617" y="450"/>
-				<omgdi:waypoint x="1617" y="1340"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="1537" y="879" width="160" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			
 			<bpmndi:BPMNEdge bpmnElement="ExecutiveReturnForCorrection" id="DI_ExecutiveReturnForCorrection">
 				<omgdi:waypoint x="3974" y="1212"/>
 				<omgdi:waypoint x="3974" y="390"/>
 				<omgdi:waypoint x="4386" y="390"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="3874" y="785" width="200" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="4109.5" y="374.0" width="141" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
 			<bpmndi:BPMNEdge bpmnElement="ResubmitCorrection" id="DI_ResubmitCorrection">
 				<omgdi:waypoint x="4826" y="439"/>
 				<omgdi:waypoint x="4826" y="1359"/>
 				<omgdi:waypoint x="3051" y="1364"/>
 				<omgdi:waypoint x="3051" y="1241"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="4030" y="1323" width="440" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="ReturnForCorrection" id="DI_ReturnForCorrection">
-				<omgdi:waypoint x="5049" y="1832"/>
-				<omgdi:waypoint x="5049" y="240"/>
-				<omgdi:waypoint x="4404" y="240"/>
-				<omgdi:waypoint x="4404" y="370"/>
-			</bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Ex4" id="DI_Ex4">
-				<omgdi:waypoint x="2145" y="1870"/>
-				<omgdi:waypoint x="2145" y="259"/>
-			</bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="Flow_Merge_docs" id="DI_Flow_Merge_docs">
-				<omgdi:waypoint x="2166" y="240"/>
-				<omgdi:waypoint x="2484" y="240"/>
-			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="3725.25" y="1345.75" width="249" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="ReturnForCorrection" id="DI_ReturnForCorrection"><omgdi:waypoint x="5032" y="1680"/><omgdi:waypoint x="4960" y="1680"/><omgdi:waypoint x="4960" y="240"/><omgdi:waypoint x="4406" y="240"/><omgdi:waypoint x="4406" y="370"/><bpmndi:BPMNLabel><omgdc:Bounds x="4612.5" y="224.0" width="141" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			
+			
 			<bpmndi:BPMNEdge bpmnElement="Flow_Merge_executive" id="DI_Flow_Merge_executive">
 				<omgdi:waypoint x="3071" y="1221"/>
 				<omgdi:waypoint x="3376" y="1221"/>
@@ -3378,30 +2567,23 @@
 			<bpmndi:BPMNShape bpmnElement="Lane_Admin_start" id="DI_start">
 				<omgdc:Bounds height="40" width="40" x="310" y="220"/>
 			</bpmndi:BPMNShape>
-			<bpmndi:BPMNEdge bpmnElement="Flow_3" id="DI_Flow_3">
-				<omgdi:waypoint x="797" y="239"/>
-				<omgdi:waypoint x="1597" y="239"/>
-			</bpmndi:BPMNEdge>
-			<bpmndi:BPMNEdge bpmnElement="BP02" id="ID_13200012_4670_2600_2416_001015400001">
-				<omgdi:waypoint x="6892" y="2946"/>
-				<omgdi:waypoint x="7190" y="2946"/>
-				<omgdi:waypoint x="7190" y="1900"/>
-			</bpmndi:BPMNEdge>
+			<bpmndi:BPMNEdge bpmnElement="Flow_3" id="DI_Flow_3"><omgdi:waypoint x="798" y="240"/><omgdi:waypoint x="1030" y="240"/><omgdi:waypoint x="1030" y="740"/><omgdi:waypoint x="2485" y="740"/><bpmndi:BPMNLabel><omgdc:Bounds x="1674.25" y="724.0" width="312" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+			
 			<bpmndi:BPMNEdge bpmnElement="BP03" id="ID_53200012_4670_2600_2416_001015400002">
-				<omgdi:waypoint x="6306" y="1870"/>
-				<omgdi:waypoint x="6306" y="2946"/>
-				<omgdi:waypoint x="6682" y="2946"/>
-			<bpmndi:BPMNLabel><omgdc:Bounds x="6226" y="2392" width="160" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
+				<omgdi:waypoint x="9106.0" y="1870"/>
+				<omgdi:waypoint x="9106.0" y="2946"/>
+				<omgdi:waypoint x="9482.0" y="2946"/>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="9053.5" y="2392.0" width="105" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
 			<bpmndi:BPMNShape bpmnElement="Lane_HR_BP01" id="ID_33200012_4670_2600_2416_001015400003">
-				<omgdc:Bounds height="20" width="20" x="6296" y="1646"/>
-			</bpmndi:BPMNShape>
+				<omgdc:Bounds height="20" width="20" x="9096.0" y="1646"/>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="8991.0" y="1672.0" width="230" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape>
 			<bpmndi:BPMNEdge bpmnElement="BP04" id="ID_33200012_4670_2600_2416_001015400004">
-				<omgdi:waypoint x="6306" y="1830"/>
-				<omgdi:waypoint x="6306" y="1666"/>
-			</bpmndi:BPMNEdge>
+				<omgdi:waypoint x="9106.0" y="1830"/>
+				<omgdi:waypoint x="9106.0" y="1666"/>
+			<bpmndi:BPMNLabel><omgdc:Bounds x="9049.0" y="1732.0" width="114" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge>
 			<bpmndi:BPMNShape bpmnElement="Roles" id="Roles-Diagram" isHorizontal="true">
-				<omgdc:Bounds height="2980" width="10086" x="51" y="60"/>
+				<omgdc:Bounds height="2980" width="12886" x="51" y="60"/>
 			</bpmndi:BPMNShape>
-		<bpmndi:BPMNShape id="DI_facilityEvidenceUpload" bpmnElement="facilityEvidenceUpload"><omgdc:Bounds x="7780" y="190" width="240" height="110"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_facilityEvidenceReview" bpmnElement="facilityEvidenceReview"><omgdc:Bounds x="8480" y="1800" width="250" height="110"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_facilityEvidenceDecision" bpmnElement="facilityEvidenceDecision"><omgdc:Bounds x="9110" y="1835" width="40" height="40"/></bpmndi:BPMNShape><bpmndi:BPMNEdge id="DI_Flow_23" bpmnElement="Flow_23"><omgdi:waypoint x="7296" y="1850"/><omgdi:waypoint x="7520" y="1850"/><omgdi:waypoint x="7520" y="245"/><omgdi:waypoint x="7780" y="245"/><bpmndi:BPMNLabel><omgdc:Bounds x="7530" y="800" width="200" height="50"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_EvidenceFlow_submit" bpmnElement="EvidenceFlow_submit"><omgdi:waypoint x="8020" y="245"/><omgdi:waypoint x="8605" y="245"/><omgdi:waypoint x="8605" y="1800"/><bpmndi:BPMNLabel><omgdc:Bounds x="8620" y="800" width="200" height="50"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_EvidenceFlow_decide" bpmnElement="EvidenceFlow_decide"><omgdi:waypoint x="8730" y="1855"/><omgdi:waypoint x="9110" y="1855"/></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_EvidenceFlow_finish" bpmnElement="EvidenceFlow_finish"><omgdi:waypoint x="9150" y="1855"/><omgdi:waypoint x="9700.635083" y="1855"/><bpmndi:BPMNLabel><omgdc:Bounds x="9380" y="1780" width="200" height="50"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_EvidenceFlow_return" bpmnElement="EvidenceFlow_return"><omgdi:waypoint x="9130" y="1835"/><omgdi:waypoint x="9130" y="120"/><omgdi:waypoint x="7900" y="120"/><omgdi:waypoint x="7900" y="190"/><bpmndi:BPMNLabel><omgdc:Bounds x="8820" y="85" width="200" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge></bpmndi:BPMNPlane>
+		<bpmndi:BPMNShape id="DI_facilityEvidenceUpload" bpmnElement="facilityEvidenceUpload"><omgdc:Bounds x="10580.0" y="190" width="240" height="110"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_facilityEvidenceReview" bpmnElement="facilityEvidenceReview"><omgdc:Bounds x="11280.0" y="1800" width="250" height="110"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_facilityEvidenceDecision" bpmnElement="facilityEvidenceDecision"><omgdc:Bounds x="11910.0" y="1835" width="40" height="40"/></bpmndi:BPMNShape><bpmndi:BPMNEdge id="DI_Flow_23" bpmnElement="Flow_23"><omgdi:waypoint x="10330" y="2946"/><omgdi:waypoint x="10450" y="2946"/><omgdi:waypoint x="10450" y="245"/><omgdi:waypoint x="10580" y="245"/><bpmndi:BPMNLabel><omgdc:Bounds x="10312.0" y="1579.5" width="276" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_EvidenceFlow_submit" bpmnElement="EvidenceFlow_submit"><omgdi:waypoint x="10820.0" y="245"/><omgdi:waypoint x="11405.0" y="245"/><omgdi:waypoint x="11405.0" y="1626"/><bpmndi:BPMNLabel><omgdc:Bounds x="10986.2" y="229.0" width="276" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_EvidenceFlow_decide" bpmnElement="EvidenceFlow_decide"><omgdi:waypoint x="11530.0" y="1855"/><omgdi:waypoint x="11910.0" y="1855"/></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_EvidenceFlow_finish" bpmnElement="EvidenceFlow_finish"><omgdi:waypoint x="11950.0" y="1855"/><omgdi:waypoint x="12500.635083" y="1855"/><bpmndi:BPMNLabel><omgdc:Bounds x="12096.3175415" y="1839.0" width="258" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_EvidenceFlow_return" bpmnElement="EvidenceFlow_return"><omgdi:waypoint x="11930" y="1835"/><omgdi:waypoint x="11930" y="300"/><bpmndi:BPMNLabel><omgdc:Bounds x="11855.0" y="1051.5" width="150" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNShape id="DI_docChoice" bpmnElement="docChoice"><omgdc:Bounds x="6010" y="680" width="40" height="40"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_docWithdraw" bpmnElement="docWithdraw"><omgdc:Bounds x="6360" y="680" width="40" height="40"/><bpmndi:BPMNLabel><omgdc:Bounds x="6265.0" y="726.0" width="230" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_docExec" bpmnElement="docExec"><omgdc:Bounds x="5920" y="1180" width="220" height="100"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_docExecChoice" bpmnElement="docExecChoice"><omgdc:Bounds x="6390" y="1210" width="40" height="40"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_docExecReject" bpmnElement="docExecReject"><omgdc:Bounds x="6670" y="1210" width="40" height="40"/><bpmndi:BPMNLabel><omgdc:Bounds x="6575.0" y="1256.0" width="230" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_docHR" bpmnElement="docHR"><omgdc:Bounds x="6300" y="1780" width="220" height="100"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_docHRChoice" bpmnElement="docHRChoice"><omgdc:Bounds x="7150" y="1660" width="40" height="40"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_docHRReject" bpmnElement="docHRReject"><omgdc:Bounds x="7150" y="1780" width="40" height="40"/><bpmndi:BPMNLabel><omgdc:Bounds x="7055.0" y="1826.0" width="230" height="30"/></bpmndi:BPMNLabel></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_docCorrect" bpmnElement="docCorrect"><omgdc:Bounds x="6630" y="350" width="220" height="100"/></bpmndi:BPMNShape><bpmndi:BPMNEdge id="DI_DocsStop" bpmnElement="DocsStop"><omgdi:waypoint x="6050" y="700"/><omgdi:waypoint x="6360" y="700"/><bpmndi:BPMNLabel><omgdc:Bounds x="6166.0" y="684.0" width="78" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsSigned" bpmnElement="DocsSigned"><omgdi:waypoint x="6030" y="720"/><omgdi:waypoint x="6030" y="1180"/><bpmndi:BPMNLabel><omgdc:Bounds x="5887.5" y="934.0" width="285" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsExecOpinion" bpmnElement="DocsExecOpinion"><omgdi:waypoint x="6140" y="1230"/><omgdi:waypoint x="6390" y="1230"/></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsExecNo" bpmnElement="DocsExecNo"><omgdi:waypoint x="6430" y="1230"/><omgdi:waypoint x="6670" y="1230"/><bpmndi:BPMNLabel><omgdc:Bounds x="6528.0" y="1214.0" width="44" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsExecYes" bpmnElement="DocsExecYes"><omgdi:waypoint x="6410" y="1250"/><omgdi:waypoint x="6410" y="1780"/><bpmndi:BPMNLabel><omgdc:Bounds x="6375.5" y="1499.0" width="69" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsExecEdit" bpmnElement="DocsExecEdit"><omgdi:waypoint x="6410" y="1210"/><omgdi:waypoint x="6410" y="400"/><omgdi:waypoint x="6630" y="400"/><bpmndi:BPMNLabel><omgdc:Bounds x="6449.5" y="384.0" width="141" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsHRDecision" bpmnElement="DocsHRDecision"><omgdi:waypoint x="6520" y="1830"/><omgdi:waypoint x="7480" y="1830"/><omgdi:waypoint x="7480" y="1680"/><omgdi:waypoint x="7190" y="1680"/></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsHRNo" bpmnElement="DocsHRNo"><omgdi:waypoint x="7170" y="1700"/><omgdi:waypoint x="7170" y="1780"/><bpmndi:BPMNLabel><omgdc:Bounds x="7148.0" y="1726.4" width="44" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsHREdit" bpmnElement="DocsHREdit"><omgdi:waypoint x="7150" y="1680"/><omgdi:waypoint x="6970" y="1680"/><omgdi:waypoint x="6970" y="400"/><omgdi:waypoint x="6850" y="400"/><bpmndi:BPMNLabel><omgdc:Bounds x="6899.5" y="1024.0" width="141" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsResend" bpmnElement="DocsResend"><omgdi:waypoint x="6740" y="350"/><omgdi:waypoint x="6740" y="170"/><omgdi:waypoint x="5810" y="170"/><omgdi:waypoint x="5810" y="1230"/><omgdi:waypoint x="5920" y="1230"/><bpmndi:BPMNLabel><omgdc:Bounds x="6150.5" y="154.0" width="249" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_DocsHRYes" bpmnElement="DocsHRYes"><omgdi:waypoint x="7170" y="1660"/><omgdi:waypoint x="7170" y="1570"/><omgdi:waypoint x="8200" y="1570"/><omgdi:waypoint x="8200" y="2172"/><bpmndi:BPMNLabel><omgdc:Bounds x="7616.5" y="1554.0" width="240" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNShape id="DI_recipients" bpmnElement="recipients"><omgdc:Bounds x="9770" y="2896" width="210" height="100"/></bpmndi:BPMNShape><bpmndi:BPMNShape id="DI_behko" bpmnElement="behko"><omgdc:Bounds x="10120" y="2896" width="210" height="100"/></bpmndi:BPMNShape><bpmndi:BPMNEdge id="DI_LockRecipients" bpmnElement="LockRecipients"><omgdi:waypoint x="9692" y="2946"/><omgdi:waypoint x="9770" y="2946"/></bpmndi:BPMNEdge><bpmndi:BPMNEdge id="DI_Beregistered" bpmnElement="Beregistered"><omgdi:waypoint x="9980" y="2946"/><omgdi:waypoint x="10120" y="2946"/></bpmndi:BPMNEdge><bpmndi:BPMNShape id="DI_evidenceFix" bpmnElement="evidenceFix"><omgdc:Bounds x="11810" y="190" width="240" height="110"/></bpmndi:BPMNShape><bpmndi:BPMNEdge id="DI_EvidenceResend" bpmnElement="EvidenceResend"><omgdi:waypoint x="11810" y="245"/><omgdi:waypoint x="11580" y="245"/><omgdi:waypoint x="11580" y="1650"/><omgdi:waypoint x="11429" y="1650"/><bpmndi:BPMNLabel><omgdc:Bounds x="11451.0" y="791.0" width="258" height="32"/></bpmndi:BPMNLabel></bpmndi:BPMNEdge><bpmndi:BPMNShape id="DI_evidenceReviewMerge" bpmnElement="evidenceReviewMerge" isMarkerVisible="false"><omgdc:Bounds x="11381" y="1626" width="48" height="48"/></bpmndi:BPMNShape><bpmndi:BPMNEdge id="DI_EvidenceFlow_toReview" bpmnElement="EvidenceFlow_toReview"><omgdi:waypoint x="11405" y="1674"/><omgdi:waypoint x="11405" y="1800"/></bpmndi:BPMNEdge><bpmndi:BPMNShape id="DI_Note_HR_Responsibility" bpmnElement="Note_HR_Responsibility"><omgdc:Bounds x="170" y="1730" width="540" height="145"/></bpmndi:BPMNShape></bpmndi:BPMNPlane>
 	</bpmndi:BPMNDiagram>
 </definitions>

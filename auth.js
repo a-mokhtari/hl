@@ -15,7 +15,7 @@
     if (!document.getElementById('limited-card-style')) {
       const style = document.createElement('style');
       style.id = 'limited-card-style';
-      style.textContent = '.landing-tab-list a.project-link.access-locked{position:relative!important;overflow:hidden;cursor:not-allowed;isolation:isolate}.access-locked>*{filter:blur(3px);opacity:.45;pointer-events:none}.landing-tab-list a.project-link.access-locked::after{content:"🔒";position:absolute;inset:0;display:grid;place-items:center;font-size:38px;background:#eef2ff55;z-index:5;filter:none;opacity:1}';
+      style.textContent = '.landing-tab-list a.project-link.access-locked{position:relative!important;overflow:hidden;cursor:not-allowed;isolation:isolate}.access-locked>*{filter:blur(3px);opacity:.45;pointer-events:none}.landing-tab-list a.project-link.access-locked::after{content:"📝";position:absolute;inset:0;display:grid;place-items:center;padding-bottom:26px;font-size:34px;line-height:1;background:#eef2ff55;z-index:5}.landing-tab-list a.project-link.access-locked::before{content:"در دست تدوین";position:absolute;inset:auto auto auto 50%;top:calc(50% + 8px);transform:translateX(-50%);white-space:nowrap;border-radius:8px;padding:2px 9px;background:#fff;color:#334155;font-size:14px;font-weight:700;line-height:1.6;z-index:6}';
       document.head.append(style);
     }
     document.querySelectorAll('.landing-tab-list a.project-link').forEach(function (link) {
@@ -25,8 +25,8 @@
       link.classList.toggle('access-locked', locked);
       if (locked) {
         link.setAttribute('aria-disabled', 'true');
-        link.setAttribute('aria-label', link.textContent.trim() + ' — قفل؛ دسترسی محدود');
-        link.title = 'این بخش برای سطح دسترسی فعلی قفل است';
+        link.setAttribute('aria-label', link.textContent.trim() + ' — در دست تدوین');
+        link.title = 'در دست تدوین';
       } else {
         link.removeAttribute('aria-disabled');
         link.removeAttribute('aria-label');

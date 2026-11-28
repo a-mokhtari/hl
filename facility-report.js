@@ -21,7 +21,7 @@
   }
   if(closedStates.has(r.state)){
    const action=r.history?.at(-1);
-   const name=(r.state==='withdrawn'?r.person?.name:null)||action?.actorName||action?.actor;
+   const name=(r.state==='withdrawn'?r.person?.name:null)||(action&&historyActorName(r,action))||action?.actor;
    if(name)return 'انجام‌دهنده: '+name;
   }
   return '—';
@@ -34,13 +34,14 @@
   count.textContent=number.format(rows.length)+' پرونده · به ترتیب آخرین تغییر';
   const table=document.createElement('table');
   const head=table.createTHead().insertRow();
-  for(const label of ['شماره پرونده','متقاضی','سازمان','نوع تسهیلات','وضعیت فعلی','مسئول اقدام / انجام‌دهنده','آخرین تغییر']){
+  for(const label of ['شماره پرونده','متقاضی','سازمان','نوع تسهیلات','وضعیت فعلی','مسئول اقدام / انجام‌دهنده','آخرین تغییر','مسیر گردش']){
    const th=document.createElement('th');th.scope='col';th.textContent=label;head.append(th);
   }
   const tbody=table.createTBody();
   for(const r of rows){
    const tr=tbody.insertRow(), at=lastUpdate(r);
    for(const value of [r.id,r.person?.name,r.person?.place?.split('/')[0].trim(),r.type,titles[r.state],caseActor(r),at?date.format(at):null])tr.insertCell().textContent=value||'—';
+   const route=document.createElement('button');route.type='button';route.className='btn mini report-route-button';route.textContent='مسیر گردش';route.setAttribute('aria-haspopup','dialog');route.onclick=()=>showCaseRoute(r,true);tr.insertCell().append(route);
   }
   const scroll=document.createElement('div');scroll.className='facility-report-table';scroll.tabIndex=0;scroll.setAttribute('aria-label','جدول پرونده‌ها');scroll.append(table);
   body.replaceChildren(count,scroll);

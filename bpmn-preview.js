@@ -8,7 +8,9 @@
     ['navy', 'سورمه‌ای', '#0d1b2a'], ['blue', 'آبی', '#1e40af'],
     ['orange', 'نارنجی', '#9a3412'], ['purple', 'بنفش', '#6b21a8'],
     ['green', 'سبز', '#166534'], ['teal', 'فیروزه‌ای', '#115e59'],
-    ['rose', 'زرشکی', '#9f1239'], ['slate', 'خاکستری', '#334155']
+    ['rose', 'زرشکی', '#9f1239'], ['slate', 'خاکستری', '#334155'],
+    ['amber', 'کهربایی', '#865400'], ['indigo', 'نیلی', '#4338a2'], ['olive', 'زیتونی', '#53651d'],
+    ['berry', 'ارغوانی', '#952168'], ['coffee', 'قهوه‌ای', '#694638'], ['white', 'سفید', '#ffffff']
   ];
   let selectedTheme = 'blue';
   try { selectedTheme = localStorage.getItem('housing-bpmn-theme-v166') || 'blue'; } catch (_) {}
@@ -19,7 +21,9 @@
       const registry = viewer.get('elementRegistry');
       registry.getAll().filter(e => e.type === 'bpmn:UserTask').forEach(e => {
         const rect = registry.getGraphics(e).querySelector('.djs-visual > rect');
-        if (rect) rect.style.setProperty('fill', color, 'important');
+        if (rect) {rect.style.setProperty('fill', color, 'important'); rect.style.setProperty('stroke',selectedTheme === 'white' ? '#475569' : '#ffffff','important');}
+        const title = registry.getGraphics(e).querySelector('.bpmn-task-title');
+        if (title) title.style.color = selectedTheme === 'white' ? '#172b46' : '#fff';
       });
     }
     themePanel.querySelectorAll('button').forEach(b => {
@@ -42,7 +46,7 @@
     button.type = 'button';
     button.textContent = name;
     button.dataset.theme = id;
-    button.style.cssText = `background:${color};color:#fff;border:1px solid transparent;border-radius:6px;padding:5px 10px;font:inherit;line-height:1.5;cursor:pointer`;
+    button.style.cssText = `background:${color};color:${id === 'white' ? '#172b46' : '#fff'};border:1px solid #94a3b8;border-radius:6px;padding:5px 10px;font:inherit;line-height:1.5;cursor:pointer`;
     button.onclick = () => {
       selectedTheme = id;
       try { localStorage.setItem('housing-bpmn-theme-v166', id); } catch (_) {}
@@ -52,12 +56,8 @@
   });
   canvas.parentElement.insertBefore(themePanel, document.getElementById('bpmn-status'));
   applyTheme();
-  const laneThemes = [
-    ['blue', 'آبی', '#eff6ff'], ['navy', 'سورمه‌ای', '#e2e8f0'],
-    ['orange', 'نارنجی', '#fff7ed'], ['purple', 'بنفش', '#f5f3ff'],
-    ['green', 'سبز', '#f0fdf4'], ['teal', 'فیروزه‌ای', '#f0fdfa'],
-    ['rose', 'صورتی', '#fff1f2'], ['white', 'سفید', '#ffffff']
-  ];
+  const laneFills = {navy:'#e2e8f0', blue:'#eff6ff', orange:'#fff7ed', purple:'#f5f3ff', green:'#f0fdf4', teal:'#f0fdfa', rose:'#fff1f2', slate:'#edf0f3', amber:'#fff0c5', indigo:'#e5e7ff', olive:'#e9efcf', berry:'#f7ddef', coffee:'#efdfd4', white:'#ffffff'};
+  const laneThemes = themes.map(([id,name]) => [id,name,laneFills[id]]);
   let selectedLaneTheme = 'blue';
   try { selectedLaneTheme = localStorage.getItem('housing-bpmn-lane-theme') || 'blue'; } catch (_) {}
   if (!laneThemes.some(t => t[0] === selectedLaneTheme)) selectedLaneTheme = 'blue';
@@ -69,15 +69,64 @@
   laneTitle.textContent = 'تم Laneها';
   lanePanel.appendChild(laneTitle);
   themeTitle.textContent = 'تم تسک‌ها';
+  const laneOverrides = new Map();
+  try {
+    for (const [id, color] of Object.entries(JSON.parse(localStorage.getItem('housing-bpmn-lane-colors') || '{}'))) {
+      if (typeof color === 'string' && /^#[0-9a-f]{6}$/i.test(color)) laneOverrides.set(id, color);
+    }
+  } catch (_) {}
+  const customPanel = document.createElement('div');
+  customPanel.style.cssText = lanePanel.style.cssText;
+  const laneLabel = document.createElement('label');
+  laneLabel.textContent = 'رنگ جداگانهٔ Lane: ';
+  const laneSelect = document.createElement('select');
+  const fields = document.createElement('div');
+  fields.style.cssText = 'display:grid;grid-template-columns:minmax(0,310px) 32px max-content;align-items:center;gap:4px 6px;max-width:100%;min-width:0';
+  laneLabel.style.cssText = 'grid-column:1/-1;margin:0';
+  laneSelect.id = 'bpmn-custom-lane-select';
+  laneSelect.style.cssText = 'width:100%;min-width:0;margin:0';
+  laneLabel.htmlFor = laneSelect.id;
+  const picker = document.createElement('input');
+  picker.type = 'color'; picker.setAttribute('aria-label', 'انتخاب رنگ Lane');
+  const reset = document.createElement('button');
+  reset.type = 'button'; reset.textContent = 'بازگشت به تم عمومی';
+  const wheel = document.createElement('span');
+  wheel.style.cssText = 'position:relative;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:conic-gradient(#ec4759,#ffb735,#e7df4a,#52bf74,#35becb,#5880df,#b857ce,#ec4759);box-shadow:0 0 0 1px #64748b55';
+  const sample = document.createElement('span');
+  sample.style.cssText = 'width:14px;height:14px;border-radius:50%;border:2px solid white;box-shadow:0 0 2px #334155';
+  picker.style.cssText = 'position:absolute;inset:0;box-sizing:border-box;width:100%;height:100%;min-width:0;min-height:0;margin:0;padding:0;opacity:0;cursor:pointer';
+  picker.onfocus = () => { wheel.style.outline = '2px solid #334155'; wheel.style.outlineOffset = '2px'; };
+  picker.onblur = () => { wheel.style.outline = ''; };
+  wheel.append(sample, picker);
+  fields.append(laneLabel, laneSelect, wheel, reset);
+  customPanel.append(fields);
+  function syncPicker() {
+    picker.disabled = !laneSelect.value;
+    picker.value = laneOverrides.get(laneSelect.value) || laneFills[selectedLaneTheme];
+    sample.style.backgroundColor = picker.value;
+    reset.disabled = !laneOverrides.has(laneSelect.value);
+  }
+  function saveOverride(color) {
+    if (!laneSelect.value) return;
+    if (color) laneOverrides.set(laneSelect.value, color); else laneOverrides.delete(laneSelect.value);
+    try { localStorage.setItem('housing-bpmn-lane-colors', JSON.stringify(Object.fromEntries(laneOverrides))); } catch (_) {}
+    applyLaneTheme();
+  }
+  picker.oninput = () => saveOverride(picker.value);
+  reset.onclick = () => saveOverride(null);
+  laneSelect.onchange = syncPicker;
   function applyLaneTheme() {
     const color = laneThemes.find(t => t[0] === selectedLaneTheme)[2];
     if (viewer) {
       const registry = viewer.get('elementRegistry');
       registry.getAll().filter(e => e.type === 'bpmn:Lane' || e.type === 'bpmn:Participant').forEach(e => {
         const rect = registry.getGraphics(e).querySelector('.djs-visual > rect');
-        if (rect) { rect.style.setProperty('fill', color, 'important'); rect.style.setProperty('fill-opacity', '1', 'important'); }
+        if (e.type === 'bpmn:Lane' && !Array.from(laneSelect.options).some(o => o.value === e.id)) laneSelect.add(new Option(e.businessObject.name || e.id, e.id));
+        const fill = e.type === 'bpmn:Lane' ? laneOverrides.get(e.id) || color : color;
+        if (rect) { rect.style.setProperty('fill', fill, 'important'); rect.style.setProperty('fill-opacity', '1', 'important'); }
       });
     }
+    syncPicker();
     lanePanel.querySelectorAll('button').forEach(b => {
       const active = b.dataset.theme === selectedLaneTheme;
       b.setAttribute('aria-pressed', String(active));
@@ -88,7 +137,7 @@
   laneThemes.forEach(([id, name, color]) => {
     const button = document.createElement('button');
     button.type = 'button'; button.textContent = name; button.dataset.theme = id;
-    button.style.cssText = `background:${themes.find(t => t[0] === id)?.[2] || '#64748b'};color:#fff;border:1px solid transparent;border-radius:6px;padding:5px 10px;font:inherit;line-height:1.5;cursor:pointer`;
+    button.style.cssText = `background:${themes.find(t => t[0] === id)?.[2] || '#64748b'};color:${id === 'white' ? '#172b46' : '#fff'};border:1px solid #94a3b8;border-radius:6px;padding:5px 10px;font:inherit;line-height:1.5;cursor:pointer`;
     button.onclick = () => {
       selectedLaneTheme = id;
       try { localStorage.setItem('housing-bpmn-lane-theme', id); } catch (_) {}
@@ -96,7 +145,7 @@
     };
     lanePanel.appendChild(button);
   });
-  themePanel.after(lanePanel);
+  themePanel.after(lanePanel, customPanel);
   applyLaneTheme();
   function layoutXML() {
     const source = document.getElementById('bpmn-source').textContent;
@@ -144,7 +193,7 @@
     return new XMLSerializer().serializeToString(doc);
   }
   async function render() {
-    if (!section.open || !canvas.getClientRects().length || loading) return;
+    if ((section.matches('details') && !section.open) || !canvas.getClientRects().length || loading) return;
     loading = true;
     try {
       if (!viewer) {
@@ -206,7 +255,7 @@
             title.setAttribute('dir', 'rtl');
             title.className = 'bpmn-lane-title';
             title.textContent = element.businessObject.name || '';
-            title.style.cssText = 'width:100%;height:100%;display:flex;align-items:center;justify-content:center;box-sizing:border-box;white-space:nowrap;font-family:Vazir,sans-serif;font-size:19px;font-weight:700;line-height:1;color:#0d1b2a;text-align:center;';
+            title.style.cssText = 'width:100%;height:100%;display:flex;align-items:center;justify-content:center;box-sizing:border-box;white-space:nowrap;font-family:BpmnVazir,sans-serif;font-size:19px;font-weight:700;line-height:1;color:#0d1b2a;text-align:center;';
             foreign.appendChild(title);
             group.appendChild(foreign);
             visual.appendChild(group);
@@ -224,6 +273,17 @@
               circle.style.setProperty('fill', '#dc2626', 'important');
               circle.style.setProperty('stroke', '#991b1b', 'important');
             }
+          }
+          if (element.id === 'Note_HR_Responsibility') {
+            const visual = registry.getGraphics(element).querySelector('.djs-visual');
+            visual.querySelectorAll('text').forEach(t => t.remove());
+            const box = document.createElementNS('http://www.w3.org/2000/svg', 'foreignObject');
+            box.setAttribute('x', '10'); box.setAttribute('y', '0');
+            box.setAttribute('width', String(element.width - 20)); box.setAttribute('height', String(element.height));
+            const note = document.createElementNS('http://www.w3.org/1999/xhtml', 'div');
+            note.dir = 'rtl'; note.style.cssText = 'display:grid;align-content:center;height:100%;text-align:center;font:700 18px/1.55 BpmnVazir,sans-serif;color:#172d43';
+            note.textContent = element.businessObject.text;
+            box.appendChild(note); visual.appendChild(box);
           }
           if (!isTask && !isLabel) return;
           const graphics = registry.getGraphics(element);
@@ -265,7 +325,8 @@
           title.setAttribute('class', 'bpmn-task-title');
           title.setAttribute('dir', 'rtl');
           title.textContent = element.businessObject.name || '';
-          title.style.fontFamily = 'Vazir, sans-serif';
+          title.style.fontFamily = 'BpmnVazir, sans-serif';
+          title.style.fontWeight = '700';
           if (isTask) { title.style.color = '#ffffff'; title.style.fontWeight = '700'; }
           title.style.fontSize = '13.608px';
           if (isLabel) { title.style.background = 'transparent'; title.style.lineHeight = '1.6'; }
@@ -277,7 +338,11 @@
             title.style.border = 'none';
             title.style.borderRadius = '0';
             title.style.padding = '0 3px';
-            title.style.alignItems = 'flex-end';
+            title.style.alignItems = 'center';
+            const caption = document.createElement('span');
+            caption.textContent = title.textContent;
+            caption.style.cssText = 'background:white;padding:0 4px;border-radius:3px;line-height:1.35;';
+            title.replaceChildren(caption);
             title.dataset.flowId = element.businessObject.id;
           }
           if (isLabel && ['BP03', 'Ex1', 'Ex2', 'Flow_9', 'ExecutiveReturnForCorrection'].includes(element.businessObject.id)) {

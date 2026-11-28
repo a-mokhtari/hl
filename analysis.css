@@ -18,10 +18,15 @@
 .analysis-nav a:nth-child(15n+15){background:#d1fae5;color:#065f46;border:1px solid #065f4630}
 .analysis-nav a:hover{filter:brightness(.95);text-decoration:underline}.analysis-nav a:focus-visible{outline:3px solid #2563eb;outline-offset:2px}@media print{.business-print{display:none!important}}
 
-#bpmn-canvas{height:650px;width:100%;background:white;border:1px solid #cbd5e1;border-radius:12px;overflow:hidden}#bpmn-canvas svg{font-family:Vazir,sans-serif}.bpmn-toolbar{display:flex;gap:8px;flex-wrap:wrap}.bjs-powered-by{display:block} @media(max-width:600px){#bpmn-canvas{height:480px}}
+#bpmn-canvas{height:650px;width:100%;background:white;border:1px solid #cbd5e1;border-radius:12px;overflow:hidden}#bpmn-canvas svg{font-family:Vazir,sans-serif}.bpmn-toolbar{display:flex;gap:8px;flex-wrap:wrap}
+#bpmn-in{--action:#087450;--shade:#07513b}#bpmn-out{--action:#ab4d0d;--shade:#793505}#bpmn-fullscreen{--action:#7646ad;--shade:#513189}#bpmn-fit{--action:#2867ae;--shade:#193e79}#bpmn-download-png{--action:#087487;--shade:#075261}#bpmn-download-pdf{--action:#ac3466;--shade:#792046}
+#analysis-bpmn .bpmn-toolbar button {background:linear-gradient(140deg,var(--action),var(--shade));color:white;border:1px solid var(--shade);border-radius:10px;font-weight:700;box-shadow:0 2px 5px #18203925}
+#analysis-bpmn .bpmn-toolbar button:hover:not(:disabled){filter:brightness(.91)}#analysis-bpmn .bpmn-toolbar button:focus-visible{outline:3px solid #152d4d;outline-offset:2px}#analysis-bpmn .bpmn-toolbar button:disabled{opacity:.65}
+.bjs-powered-by{display:block} @media(max-width:600px){#bpmn-canvas{height:480px}}
 
 .bpmn-preview:fullscreen{background:#fff;padding:20px;box-sizing:border-box;overflow:auto}.bpmn-preview:fullscreen #bpmn-canvas{height:calc(100vh - 180px)}#bpmn-canvas .djs-label{font-family:Vazir,sans-serif!important;font-size:12px!important}#bpmn-canvas .djs-connection path{stroke:#334155!important}#bpmn-canvas .djs-container{width:100%;height:100%}
 
 #bpmn-canvas svg text{direction:ltr;unicode-bidi:plaintext}#bpmn-canvas .djs-visual rect{fill:#f0f5fc!important;stroke:#334d70!important}#bpmn-canvas .djs-visual polygon{fill:#fff7df!important;stroke:#8a6824!important}
 
+@font-face{font-family:BpmnVazir;src:url('assets/fonts/Vazir-Regular.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
 #bpmn-canvas .bpmn-task-title{box-sizing:border-box;width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;direction:rtl;unicode-bidi:isolate;white-space:normal;overflow-wrap:break-word;line-height:1.55;font:12px/1.55 Vazir,sans-serif;color:#172b46;padding:0 3px;overflow:hidden}

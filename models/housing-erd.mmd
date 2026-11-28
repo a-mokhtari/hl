@@ -216,3 +216,24 @@ erDiagram
     HOUSING_REQUEST ||--o{ FACILITY_EVIDENCE : has_evidence
     FACILITY_EVIDENCE ||--|{ EVIDENCE_ATTACHMENT : includes_files
     HOUSING_REQUEST ||--o{ EVIDENCE_REVIEW : evidence_reviews
+ HOUSING_REQUEST ||--o| FINAL_RECIPIENT_LIST : finalizes
+ FINAL_RECIPIENT_LIST ||--o{ FINAL_RECIPIENT : contains
+ HOUSING_REQUEST ||--o| BEHEK_DEMO_RECEIPT : records
+ HOUSING_REQUEST ||--o{ EVIDENCE_NOTICE : notifies
+ FINAL_RECIPIENT_LIST {
+   string mode
+   datetime finalized_at
+ }
+ FINAL_RECIPIENT {
+   string full_name
+   string national_id
+ }
+ BEHEK_DEMO_RECEIPT {
+   string report_id
+   string receipt_number
+   datetime registered_at
+ }
+ EVIDENCE_NOTICE {
+   string message
+   datetime issued_at
+ }
